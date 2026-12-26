@@ -1,0 +1,3873 @@
+{
+ "A4KPushService.Updates": {
+  "s2dm_message": [
+   "Str",
+   "w"
+  ]
+ },
+ "AssetOwnership.DeviceSharingUpdated": {
+  "adm_message": [
+   "Str",
+   "w"
+  ],
+  "adm_registration": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ]
+ },
+ "CampaignSync.Invalidate": {
+  "adm_message": [
+   "Str",
+   "w"
+  ],
+  "adm_registration": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ]
+ },
+ "CampaignSync.Update": {
+  "adm_message": [
+   "Str",
+   "w"
+  ],
+  "adm_registration": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ]
+ },
+ "DPCService.SettingChanged": {
+  "adm_message": [
+   "Str",
+   "w"
+  ],
+  "adm_registration": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ]
+ },
+ "DeviceMessaging.LanguageLayer.MessageResponse": {
+  "adm_message": [
+   "Str",
+   "w"
+  ],
+  "adm_registration": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ]
+ },
+ "HouseholdMessage.Updates": {
+  "adm_message": [
+   "Str",
+   "w"
+  ],
+  "adm_registration": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ]
+ },
+ "KindleDemoCloudApproach.ActivateDemo": {
+  "adm_message": [
+   "Str",
+   "w"
+  ],
+  "adm_registration": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ]
+ },
+ "KindleDemoCloudApproach.GetAvailableDemos": {
+  "adm_message": [
+   "Str",
+   "w"
+  ],
+  "adm_registration": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ]
+ },
+ "KindleDemoCloudApproach.ResetDemo": {
+  "adm_message": [
+   "Str",
+   "w"
+  ],
+  "adm_registration": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.acs.ace_eventmgr": {
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.acs.ace_messaging_service": {
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.acs.acedropboxd": {
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.acs.logmgr": {
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "triggerCrashUpload": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.acs.minerva": {
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "resetCustomerInfo": [
+   "Int",
+   "w"
+  ],
+  "triggerFlush": [
+   "Int",
+   "w"
+  ],
+  "triggerUpload": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.amazon.ebook.util.net.certmanutilities": {},
+ "com.amazon.einkreader.notes": {
+  "NeoNotes": [
+   "Has",
+   "rw"
+  ],
+  "annotationsUpdate": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.amazon.java.messagingservice": {
+  "adm_message": [
+   "Str",
+   "w"
+  ],
+  "adm_registration": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.amazon.kindle.inputMethod": {
+  "keyboardCommit": [
+   "Str",
+   "w"
+  ],
+  "keyboardDelete": [
+   "Str",
+   "w"
+  ],
+  "keyboardGetSurround": [
+   "Str",
+   "w"
+  ],
+  "keyboardReplace": [
+   "Str",
+   "w"
+  ],
+  "keyboardSetPreeditString": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.amazon.kindlecontentdownloadmanager": {
+  "active": [
+   "Has",
+   "rw"
+  ],
+  "assetstatus": [
+   "Has",
+   "rw"
+  ],
+  "cancel": [
+   "Has",
+   "rw"
+  ],
+  "download": [
+   "Has",
+   "rw"
+  ],
+  "ondemand": [
+   "Has",
+   "rw"
+  ],
+  "preloadnonrequiredassets": [
+   "Has",
+   "rw"
+  ],
+  "preloadrequiredassets": [
+   "Has",
+   "rw"
+  ],
+  "tododownload": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.amazon.logmgr": {},
+ "com.amazon.messaging": {},
+ "com.kpp.assetManagement": {
+  "smdAdded": [
+   "Has",
+   "rw"
+  ],
+  "smdRemoved": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.ksdk.notebooksmgmt": {
+  "UpdateNotebookMetadata": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.AaMenuApplication": {
+  "OpenAaDialog": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.AnnotationExport": {},
+ "com.lab126.AnnotationNotebook": {
+  "annotationsRegrouping": [
+   "Str",
+   "w"
+  ],
+  "annotationsResponse": [
+   "Str",
+   "w"
+  ],
+  "bookClosed": [
+   "Str",
+   "w"
+  ],
+  "notesUpdated": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.CVMAnnotationProxy": {
+  "annotationChangeResponseToJava": [
+   "Has",
+   "rw"
+  ],
+  "annotationsDualWriteToLegacy": [
+   "Has",
+   "rw"
+  ],
+  "annotationsKSDKUpdateEvent": [
+   "Has",
+   "rw"
+  ],
+  "annotationsRequest": [
+   "Str",
+   "w"
+  ],
+  "importAnnotationsResponse": [
+   "Has",
+   "rw"
+  ],
+  "importWaypointsResponse": [
+   "Has",
+   "rw"
+  ],
+  "sendAnnotations": [
+   "Has",
+   "rw"
+  ],
+  "sendReadingProgress": [
+   "Has",
+   "rw"
+  ],
+  "sendWaypoints": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.CVMShadowModeManager": {
+  "KPPACShadowModeManagerDualWrite": [
+   "Int",
+   "w"
+  ],
+  "KPPACShadowModeManagerShouldSyncKSDKAnnotations": [
+   "Int",
+   "w"
+  ],
+  "KPPACShadowModeManagerShouldSyncLegacySidecarAndJournal": [
+   "Int",
+   "w"
+  ],
+  "KPPACShadowModeManagerUseKSDK": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.ContentDownloadManagerApplication": {
+  "transferProgressNotification": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.DeviceAuthenticationService": {
+  "authcookies": [
+   "Str",
+   "r"
+  ],
+  "cookies": [
+   "Str",
+   "r"
+  ],
+  "fetchAuthCookies": [
+   "Int",
+   "w"
+  ],
+  "fetchAuthCookiesForRegionalStack": [
+   "Int",
+   "w"
+  ],
+  "installCredentials": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.IdentityService": {
+  "accessToken": [
+   "Has",
+   "rw"
+  ],
+  "invalidateAccessToken": [
+   "Str",
+   "w"
+  ],
+  "mykUrl": [
+   "Str",
+   "r"
+  ],
+  "refreshCache": [
+   "Str",
+   "w"
+  ],
+  "refreshToken": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.InBookDialogService": {
+  "showDialog": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.JournalingService": {
+  "isAnnotationEnabled": [
+   "Int",
+   "r"
+  ],
+  "isEnabled": [
+   "Int",
+   "r"
+  ],
+  "setAnnotationEnabled": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.KIWIBridge": {
+  "uiQuery": [
+   "Str",
+   "w"
+  ],
+  "uiQueryHash": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.KPPExport.Export": {
+  "exportHWREnabled": [
+   "Str",
+   "w"
+  ],
+  "exportQuickHWREnabled": [
+   "Str",
+   "w"
+  ],
+  "exportStage": [
+   "Str",
+   "rw"
+  ],
+  "invokeAction": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.KPPExport.ExportSource": {
+  "closeIndex": [
+   "Int",
+   "rw"
+  ],
+  "exportLayoutSettings": [
+   "Str",
+   "r"
+  ],
+  "exportUpdateJournal": [
+   "Str",
+   "rw"
+  ],
+  "invokeAction": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.lab126.KPPLibrary.Book": {
+  "invokeAction": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.KPPLibrary.InBookSearch": {
+  "invokeAction": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.KPPLibrary.Search": {
+  "invokeAction": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.KPPMainApp": {
+  "captivePortalResponse": [
+   "Str",
+   "w"
+  ],
+  "demoWifiNotAvailableAlertResponse": [
+   "Str",
+   "w"
+  ],
+  "enableTutorial": [
+   "Str",
+   "w"
+  ],
+  "filter": [
+   "Str",
+   "w"
+  ],
+  "freetimeSuggestionsResult": [
+   "Str",
+   "w"
+  ],
+  "go": [
+   "Str",
+   "w"
+  ],
+  "grokSuggestionsResult": [
+   "Str",
+   "w"
+  ],
+  "handleSearchTerm": [
+   "Str",
+   "w"
+  ],
+  "load": [
+   "Str",
+   "w"
+  ],
+  "pause": [
+   "Str",
+   "w"
+  ],
+  "pingKppWins": [
+   "Str",
+   "w"
+  ],
+  "sort": [
+   "Str",
+   "w"
+  ],
+  "storeSecondarySuggestionsResult": [
+   "Str",
+   "w"
+  ],
+  "uiQueryHash": [
+   "Has",
+   "rw"
+  ],
+  "unload": [
+   "Str",
+   "w"
+  ],
+  "wifiPopupDone": [
+   "Str",
+   "w"
+  ],
+  "wirelessOn": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.KPPMainApp.debug": {},
+ "com.lab126.KPPMainApp.debugMenu": {},
+ "com.lab126.KPPNavigation": {},
+ "com.lab126.KPPProfiles": {
+  "activeProfileName": [
+   "Str",
+   "rw"
+  ],
+  "invokeAction": [
+   "Str",
+   "w"
+  ],
+  "requestReceiversByAsin": [
+   "Str",
+   "w"
+  ],
+  "setContentSharing": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.KPPStoreShopping": {
+  "clearStore": [
+   "Str",
+   "w"
+  ],
+  "go": [
+   "Str",
+   "w"
+  ],
+  "isBacchusStoreEnabled": [
+   "Str",
+   "rw"
+  ],
+  "isBacchusStoreEnabledFromHome": [
+   "Str",
+   "rw"
+  ],
+  "isBacchusStoreEnabledFromStore": [
+   "Str",
+   "rw"
+  ],
+  "load": [
+   "Str",
+   "w"
+  ],
+  "pause": [
+   "Str",
+   "w"
+  ],
+  "satisfiesBacchusPreconditions": [
+   "Str",
+   "rw"
+  ],
+  "unload": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.KSDKLibrary.Actions": {},
+ "com.lab126.KSDKLibrary.Downloads": {},
+ "com.lab126.KSDKLibrary.UserData": {},
+ "com.lab126.KSDKLibrary.connectionutil": {},
+ "com.lab126.KSDKNotebooks.metadataSync": {},
+ "com.lab126.KSDKSearch.LibrarySearch": {},
+ "com.lab126.KSDKSearch.Search": {
+  "kppOnSearchResultUpdated": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.KSDKSearch.SearchView": {},
+ "com.lab126.KeyboardLayout": {
+  "downloadKeyboardItem": [
+   "Str",
+   "w"
+  ],
+  "keyboardData": [
+   "Str",
+   "r"
+  ],
+  "selectedKeyboard": [
+   "Str",
+   "w"
+  ],
+  "selectedKeyboardsCount": [
+   "Int",
+   "r"
+  ]
+ },
+ "com.lab126.KidsNetworkModule": {},
+ "com.lab126.KindleIdentity": {
+  "GUID": [
+   "Str",
+   "r"
+  ],
+  "deviceType": [
+   "Str",
+   "r"
+  ]
+ },
+ "com.lab126.LocalizationServices": {
+  "allLanguages": [
+   "Str",
+   "r"
+  ],
+  "chineseSortOrder": [
+   "Str",
+   "rw"
+  ],
+  "defaultDictionary": [
+   "Str",
+   "w"
+  ],
+  "defaultLanguage": [
+   "Str",
+   "w"
+  ],
+  "defaultLanguageData": [
+   "Str",
+   "r"
+  ],
+  "dictionaryLanguageData": [
+   "Str",
+   "r"
+  ],
+  "getTreatment": [
+   "Has",
+   "rw"
+  ],
+  "kllDictionary": [
+   "Str",
+   "w"
+  ],
+  "libraryURI": [
+   "Str",
+   "r"
+  ],
+  "newItemLanguage": [
+   "Str",
+   "w"
+  ],
+  "refreshCache": [
+   "Str",
+   "w"
+  ],
+  "registerKWIS": [
+   "Str",
+   "rw"
+  ],
+  "updateContentPack": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.PasswordService": {
+  "isEnabled": [
+   "Int",
+   "r"
+  ],
+  "setPasscode": [
+   "Has",
+   "rw"
+  ],
+  "validatePasscodeAction": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.RefreshSensitivity": {
+  "refreshEveryPage": [
+   "Int",
+   "rw"
+  ]
+ },
+ "com.lab126.TwilightService": {
+  "updateCache": [
+   "Int",
+   "rw"
+  ]
+ },
+ "com.lab126.UpsellEligibilityService": {
+  "checkSidekickUpsellEligibility": [
+   "Int",
+   "r"
+  ],
+  "finalizeUpsell": [
+   "Str",
+   "w"
+  ],
+  "launchUpsellIfEligible": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.accountinfoprovider": {},
+ "com.lab126.acsbt": {
+  "SetACSHalTraceLevel": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.adManager": {
+  "adImpression": [
+   "Str",
+   "w"
+  ],
+  "adViewerMessage": [
+   "Str",
+   "w"
+  ],
+  "buttonClicked": [
+   "Str",
+   "w"
+  ],
+  "contentFilteringPref": [
+   "Int",
+   "rw"
+  ],
+  "forceVisibleAdId": [
+   "Str",
+   "rw"
+  ],
+  "ingestAdFile": [
+   "Str",
+   "w"
+  ],
+  "isAdUnitDevice": [
+   "Int",
+   "r"
+  ],
+  "recommendedAdsPref": [
+   "Int",
+   "rw"
+  ],
+  "restart": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.adRotationManager": {
+  "currentAd": [
+   "Str",
+   "r"
+  ],
+  "currentBackupAd": [
+   "Str",
+   "r"
+  ],
+  "nextAd": [
+   "Str",
+   "r"
+  ],
+  "peekNextAd": [
+   "Str",
+   "r"
+  ],
+  "restart": [
+   "Str",
+   "w"
+  ],
+  "startRotationController": [
+   "Str",
+   "r"
+  ]
+ },
+ "com.lab126.amazonRegistrationService": {
+  "GetCOR": [
+   "Str",
+   "r"
+  ],
+  "GetDeviceName": [
+   "Str",
+   "r"
+  ],
+  "GetMarketplace": [
+   "Str",
+   "r"
+  ],
+  "GetUserGivenName": [
+   "Str",
+   "r"
+  ],
+  "GetUserName": [
+   "Str",
+   "r"
+  ],
+  "SetDeviceName": [
+   "Str",
+   "w"
+  ],
+  "deregister": [
+   "Int",
+   "w"
+  ],
+  "fetchPreRegistrationData": [
+   "Str",
+   "w"
+  ],
+  "getDeviceEmail": [
+   "Str",
+   "r"
+  ],
+  "getRegisteredEmail": [
+   "Str",
+   "r"
+  ],
+  "getRegisteredPhoneNumber": [
+   "Str",
+   "r"
+  ],
+  "isDeviceFreshUnregistered": [
+   "Int",
+   "r"
+  ],
+  "isRegistered": [
+   "Int",
+   "r"
+  ],
+  "isRegistrationPending": [
+   "Int",
+   "r"
+  ],
+  "primaryUserId": [
+   "Str",
+   "r"
+  ],
+  "registerPrimaryUser": [
+   "Has",
+   "rw"
+  ],
+  "registerSecondaryUser": [
+   "Has",
+   "rw"
+  ],
+  "registerWithPreAuthorizedCode": [
+   "Str",
+   "w"
+  ],
+  "registerWithToken": [
+   "Str",
+   "w"
+  ],
+  "signIn": [
+   "Str",
+   "w"
+  ],
+  "startCBLSignIn": [
+   "Str",
+   "w"
+  ],
+  "stopCBLSignIn": [
+   "Str",
+   "w"
+  ],
+  "updateTimeZone": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.appmgrd": {
+  "activeApp": [
+   "Str",
+   "r"
+  ],
+  "activeAppPid": [
+   "Int",
+   "r"
+  ],
+  "activeContext": [
+   "Str",
+   "rw"
+  ],
+  "activeView": [
+   "Str",
+   "r"
+  ],
+  "backButtonState": [
+   "Int",
+   "r"
+  ],
+  "backgroundAppLoaded": [
+   "Str",
+   "w"
+  ],
+  "backgroundAppUnLoaded": [
+   "Str",
+   "w"
+  ],
+  "backward": [
+   "Int",
+   "w"
+  ],
+  "clearAllContext": [
+   "Int",
+   "w"
+  ],
+  "close": [
+   "Int",
+   "w"
+  ],
+  "defer": [
+   "Str",
+   "w"
+  ],
+  "forward": [
+   "Int",
+   "w"
+  ],
+  "goresult": [
+   "Str",
+   "w"
+  ],
+  "kppBackButtonPress": [
+   "Int",
+   "w"
+  ],
+  "load": [
+   "Str",
+   "w"
+  ],
+  "loadresult": [
+   "Str",
+   "w"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "logallapps": [
+   "Str",
+   "w"
+  ],
+  "loghistory": [
+   "Str",
+   "w"
+  ],
+  "oobeAppCrashResponse": [
+   "Str",
+   "w"
+  ],
+  "pauseresult": [
+   "Str",
+   "w"
+  ],
+  "peekAppHistory": [
+   "Str",
+   "r"
+  ],
+  "peekAppHistoryURI": [
+   "Str",
+   "r"
+  ],
+  "peekHistoryView": [
+   "Str",
+   "r"
+  ],
+  "popAppHistory": [
+   "Str",
+   "r"
+  ],
+  "runresult": [
+   "Str",
+   "w"
+  ],
+  "saveContextToView": [
+   "Str",
+   "w"
+  ],
+  "savecontext": [
+   "Str",
+   "w"
+  ],
+  "seekBackToView": [
+   "Str",
+   "w"
+  ],
+  "start": [
+   "Str",
+   "w"
+  ],
+  "startView": [
+   "Str",
+   "w"
+  ],
+  "startdefault": [
+   "Int",
+   "w"
+  ],
+  "stop": [
+   "Str",
+   "w"
+  ],
+  "unloadresult": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.blanket": {
+  "load": [
+   "Str",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "uiQuery": [
+   "Str",
+   "w"
+  ],
+  "unload": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.lab126.bookcacher": {
+  "cacheBook": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.booklet": {
+  "kill": [
+   "Str",
+   "w"
+  ],
+  "run": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.booklet.home": {
+  "deleteOOBE": [
+   "Str",
+   "w"
+  ],
+  "deleteOOBETutorial": [
+   "Str",
+   "w"
+  ],
+  "getChildTutorialViewed": [
+   "Has",
+   "rw"
+  ],
+  "getDisplayOptions": [
+   "Str",
+   "r"
+  ],
+  "go": [
+   "Str",
+   "w"
+  ],
+  "load": [
+   "Str",
+   "w"
+  ],
+  "oobeInitiated": [
+   "Int",
+   "r"
+  ],
+  "pause": [
+   "Str",
+   "w"
+  ],
+  "setChildCAADMonitorAcknowledged": [
+   "Str",
+   "w"
+  ],
+  "setChildTutorialViewed": [
+   "Str",
+   "w"
+  ],
+  "setFilterForGroup": [
+   "Str",
+   "w"
+  ],
+  "setFilterId": [
+   "Int",
+   "w"
+  ],
+  "setSortOrder": [
+   "Str",
+   "w"
+  ],
+  "setViewMode": [
+   "Str",
+   "w"
+  ],
+  "share": [
+   "Str",
+   "w"
+  ],
+  "startresult": [
+   "Str",
+   "w"
+  ],
+  "unload": [
+   "Str",
+   "w"
+  ],
+  "validateMerch": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.booklet.reader": {
+  "go": [
+   "Str",
+   "w"
+  ],
+  "load": [
+   "Str",
+   "w"
+  ],
+  "pause": [
+   "Str",
+   "w"
+  ],
+  "searchSelection": [
+   "Str",
+   "w"
+  ],
+  "startresult": [
+   "Str",
+   "w"
+  ],
+  "unload": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.booklet.reader.sa": {
+  "aboutTheBook": [
+   "Int",
+   "rw"
+  ]
+ },
+ "com.lab126.btService": {
+  "isAudibleAvailable": [
+   "Int",
+   "r"
+  ],
+  "isAudibleContentAvailable": [
+   "Int",
+   "r"
+  ],
+  "isPfmAudibleSupported": [
+   "Int",
+   "r"
+  ],
+  "isTTSReaderAvailable": [
+   "Int",
+   "r"
+  ]
+ },
+ "com.lab126.btfd": {
+  "BLEdisable": [
+   "Str",
+   "w"
+  ],
+  "BLEenable": [
+   "Str",
+   "w"
+  ],
+  "BTconnectedDevName": [
+   "Str",
+   "r"
+  ],
+  "BTenable": [
+   "Str",
+   "w"
+  ],
+  "BTflightMode": [
+   "Int",
+   "w"
+  ],
+  "BTmetadata": [
+   "Has",
+   "rw"
+  ],
+  "BTplaybackData": [
+   "Has",
+   "rw"
+  ],
+  "BTstate": [
+   "Int",
+   "r"
+  ],
+  "Bond": [
+   "Str",
+   "w"
+  ],
+  "Connect": [
+   "Str",
+   "w"
+  ],
+  "Disconnect": [
+   "Str",
+   "w"
+  ],
+  "DiscoverA2DP": [
+   "Int",
+   "w"
+  ],
+  "DumpStateInfo": [
+   "Int",
+   "w"
+  ],
+  "ListConnected": [
+   "Has",
+   "rw"
+  ],
+  "ListDiscovered": [
+   "Has",
+   "rw"
+  ],
+  "ListPaired": [
+   "Has",
+   "rw"
+  ],
+  "PairUserConfirmation": [
+   "Int",
+   "w"
+  ],
+  "Unbond": [
+   "Str",
+   "w"
+  ],
+  "btPopupDone": [
+   "Str",
+   "w"
+  ],
+  "currentBTOperatingMode": [
+   "Int",
+   "r"
+  ],
+  "ensureBTconnection": [
+   "Str",
+   "w"
+  ],
+  "hasNeverPaired": [
+   "Int",
+   "r"
+  ],
+  "isAudibleAvailable": [
+   "Int",
+   "r"
+  ],
+  "isBtchQueuedOrRunning": [
+   "Int",
+   "r"
+  ],
+  "isBtchRunning": [
+   "Int",
+   "r"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "triggerBTscan": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.ccat": {
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "setActiveProfile": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.chromebar": {
+  "ackLastChromeConfig": [
+   "Int",
+   "w"
+  ],
+  "activityIndicator": [
+   "Str",
+   "w"
+  ],
+  "configureChrome": [
+   "Str",
+   "w"
+  ],
+  "configureClock": [
+   "Int",
+   "w"
+  ],
+  "configurePill": [
+   "Int",
+   "w"
+  ],
+  "lastChromeConfig": [
+   "Str",
+   "rw"
+  ],
+  "replayChromeConfig": [
+   "Int",
+   "w"
+  ],
+  "searchResults": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.chromelegacy": {
+  "activityIndicator": [
+   "Str",
+   "w"
+  ],
+  "configureChrome": [
+   "Str",
+   "w"
+  ],
+  "searchResults": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.cloudcomm": {
+  "prefetchDynamicUpsellData": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.cmd": {
+  "activeInterface": [
+   "Str",
+   "r"
+  ],
+  "availableInterfaces": [
+   "Has",
+   "rw"
+  ],
+  "disableInterfaces": [
+   "Has",
+   "rw"
+  ],
+  "ensureConnection": [
+   "Str",
+   "w"
+  ],
+  "interfaceProperties": [
+   "Has",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "smsRecvRequired": [
+   "Int",
+   "rw"
+  ],
+  "wirelessEnable": [
+   "Int",
+   "rw"
+  ]
+ },
+ "com.lab126.cmm": {
+  "handleToDoItem": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.cmmnative": {},
+ "com.lab126.cmmnativeforknft": {
+  "transferProgressNotification": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.collection": {
+  "collectionPreferenceLibrary": [
+   "Int",
+   "rw"
+  ]
+ },
+ "com.lab126.connectionutils": {},
+ "com.lab126.contentpackd": {
+  "fontUpdateCallback": [
+   "Str",
+   "w"
+  ],
+  "fontsMountedState": [
+   "Int",
+   "r"
+  ],
+  "installKeyboard": [
+   "Str",
+   "w"
+  ],
+  "installTts": [
+   "Str",
+   "w"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "rebootDevice": [
+   "Str",
+   "w"
+  ],
+  "scanFont": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.coverArtService": {
+  "downloadCoverArt": [
+   "Has",
+   "rw"
+  ],
+  "downloadCoverArtBatch": [
+   "Has",
+   "rw"
+  ],
+  "getCoverDimensions": [
+   "Has",
+   "rw"
+  ],
+  "refreshCoverArt": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.cvm": {
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.lab126.dc.KPPBridge": {
+  "invokeAction": [
+   "Str",
+   "rw"
+  ],
+  "systemMenuItemSelected": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.lab126.demd": {
+  "demAppMetricsEmissionStatus": [
+   "Int",
+   "rw"
+  ],
+  "demOsMetricsEmissionStatus": [
+   "Int",
+   "rw"
+  ],
+  "logDemAppEvent": [
+   "Has",
+   "rw"
+  ],
+  "logDemAppMetric": [
+   "Has",
+   "rw"
+  ],
+  "logDemOsMetric": [
+   "Has",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.lab126.demoservice": {},
+ "com.lab126.deviced": {
+  "enable_touch": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.deviceinfoprovider": {},
+ "com.lab126.devicemetrics": {
+  "captivePortalResponse": [
+   "Str",
+   "w"
+  ],
+  "demoWifiNotAvailableAlertResponse": [
+   "Str",
+   "w"
+  ],
+  "handleToDoItem": [
+   "Str",
+   "w"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "pushAllMetrics": [
+   "Int",
+   "w"
+  ],
+  "pushClickstreamMetrics": [
+   "Int",
+   "w"
+  ],
+  "pushHighPriorityMetrics": [
+   "Int",
+   "w"
+  ],
+  "pushMetricsByClass": [
+   "Str",
+   "w"
+  ],
+  "refreshCache": [
+   "Str",
+   "w"
+  ],
+  "transferProgressHandler": [
+   "Has",
+   "rw"
+  ],
+  "wifiPopupDone": [
+   "Str",
+   "w"
+  ],
+  "wirelessOn": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.dpm.apps": {
+  "audibleContentLibrary": [
+   "Int",
+   "rw"
+  ],
+  "disableAnnotationsBackup": [
+   "Int",
+   "w"
+  ],
+  "disablePopularHighlights": [
+   "Int",
+   "w"
+  ],
+  "disablePublicNotes": [
+   "Int",
+   "w"
+  ],
+  "vocabBuilder": [
+   "Int",
+   "rw"
+  ]
+ },
+ "com.lab126.dpmManager": {
+  "contactInfo": [
+   "Str",
+   "r"
+  ],
+  "devicePolicyId": [
+   "Str",
+   "r"
+  ],
+  "getControlStatus": [
+   "Int",
+   "r"
+  ],
+  "isActiveContentDisabled": [
+   "Int",
+   "r"
+  ],
+  "isAnnotationsBackupDisabled": [
+   "Int",
+   "r"
+  ],
+  "isArchivedItemsDisabled": [
+   "Int",
+   "rw"
+  ],
+  "isBrowserDisabled": [
+   "Int",
+   "rw"
+  ],
+  "isChangeDictionaryDisabled": [
+   "Int",
+   "r"
+  ],
+  "isChangeLanguageDisabled": [
+   "Int",
+   "r"
+  ],
+  "isDeregisterDisabled": [
+   "Int",
+   "r"
+  ],
+  "isDiscoveryDisabled": [
+   "Int",
+   "rw"
+  ],
+  "isEditDeviceNameDisabled": [
+   "Int",
+   "r"
+  ],
+  "isEditPasscodeDisabled": [
+   "Int",
+   "r"
+  ],
+  "isEditPersonalInfoDisabled": [
+   "Int",
+   "r"
+  ],
+  "isExperimentalMenuDisabled": [
+   "Int",
+   "r"
+  ],
+  "isFactoryResetDisabled": [
+   "Int",
+   "r"
+  ],
+  "isKindleStoreDisabled": [
+   "Int",
+   "rw"
+  ],
+  "isManageWifiSettingsDisabled": [
+   "Int",
+   "r"
+  ],
+  "isMinPasscodeLengthEnabled": [
+   "Int",
+   "r"
+  ],
+  "isMp3PlayerDisabled": [
+   "Int",
+   "r"
+  ],
+  "isParentalPasswordSet": [
+   "Int",
+   "r"
+  ],
+  "isPopularHighlightsDisabled": [
+   "Int",
+   "r"
+  ],
+  "isPublicNotesDisabled": [
+   "Int",
+   "r"
+  ],
+  "isSettingsMenuDisabled": [
+   "Int",
+   "r"
+  ],
+  "isSocialNetworksDisabled": [
+   "Int",
+   "r"
+  ],
+  "isToggleAnnotationsBackupDisabled": [
+   "Int",
+   "r"
+  ],
+  "isTogglePopularHighlightsDisabled": [
+   "Int",
+   "r"
+  ],
+  "isTogglePublicNotesDisabled": [
+   "Int",
+   "r"
+  ],
+  "isToggleWirelessDisabled": [
+   "Int",
+   "r"
+  ],
+  "isTurnOffPasscodeDisabled": [
+   "Int",
+   "r"
+  ],
+  "isTurnOnPasscodeDisabled": [
+   "Int",
+   "r"
+  ],
+  "isWikipediaLookupDisabled": [
+   "Int",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "maxPasscodeAttempts": [
+   "Int",
+   "r"
+  ],
+  "minPasscodeLength": [
+   "Int",
+   "r"
+  ],
+  "notifyDeviceControlsStateChange": [
+   "Str",
+   "w"
+  ],
+  "parentalControlsHint": [
+   "Str",
+   "rw"
+  ],
+  "secondaryProxyExcludedHosts": [
+   "Str",
+   "r"
+  ],
+  "secondaryProxyHost": [
+   "Str",
+   "r"
+  ],
+  "secondaryProxyPort": [
+   "Str",
+   "r"
+  ],
+  "setParentalControlsPassword": [
+   "Has",
+   "rw"
+  ],
+  "showAppLockedAlert": [
+   "Has",
+   "rw"
+  ],
+  "validateParentalControlsPassword": [
+   "Has",
+   "rw"
+  ],
+  "wipeAfterMaxPasscodeAttempts": [
+   "Int",
+   "r"
+  ]
+ },
+ "com.lab126.dsus": {
+  "reportVersion": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.dynconfig": {
+  "handleToDoItem": [
+   "Str",
+   "w"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "transferProgressNotification": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.extractor.java": {
+  "add": [
+   "Str",
+   "w"
+  ],
+  "delete": [
+   "Str",
+   "w"
+  ],
+  "logExtractors": [
+   "Str",
+   "w"
+  ],
+  "update": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.fastMetrics": {
+  "captivePortalResponse": [
+   "Str",
+   "w"
+  ],
+  "demoWifiNotAvailableAlertResponse": [
+   "Str",
+   "w"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "wifiPopupDone": [
+   "Str",
+   "w"
+  ],
+  "wirelessOn": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.fastMetricsTmd": {
+  "transferProgressNotification": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.freetime": {
+  "allowlist": [
+   "Str",
+   "w"
+  ],
+  "emitClaimEvent": [
+   "Str",
+   "w"
+  ],
+  "getAllowlistedBooks": [
+   "Has",
+   "rw"
+  ],
+  "getChildProfiles": [
+   "Str",
+   "r"
+  ],
+  "getWordDefinition": [
+   "Has",
+   "rw"
+  ],
+  "isDownloadInProgress": [
+   "Int",
+   "r"
+  ],
+  "launchProfile": [
+   "Str",
+   "w"
+  ],
+  "refreshCache": [
+   "Str",
+   "w"
+  ],
+  "rejectSubscriptionOffer": [
+   "Str",
+   "w"
+  ],
+  "setParentalPin": [
+   "Str",
+   "w"
+  ],
+  "subscriptionStatus": [
+   "Int",
+   "r"
+  ],
+  "timecopSettingsUpdated": [
+   "Str",
+   "w"
+  ],
+  "updateChildrenSubscriptionStatus": [
+   "Str",
+   "w"
+  ],
+  "validateParentalPin": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.grokservice": {
+  "contextualReviewActivity": [
+   "Has",
+   "rw"
+  ],
+  "createAccount": [
+   "Has",
+   "rw"
+  ],
+  "emailSignIn": [
+   "Has",
+   "rw"
+  ],
+  "flushCache": [
+   "Str",
+   "w"
+  ],
+  "getUserName": [
+   "Str",
+   "r"
+  ],
+  "grokState": [
+   "Str",
+   "r"
+  ],
+  "isGrokLinked": [
+   "Int",
+   "r"
+  ],
+  "isLinked": [
+   "Str",
+   "r"
+  ],
+  "searchRequest": [
+   "Str",
+   "w"
+  ],
+  "unlinkGoodreads": [
+   "Int",
+   "w"
+  ],
+  "unpurchasedCollectionBooks": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.gtkstatusbar": {
+  "uiQueryHash": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.household": {
+  "activeAdultProfile": [
+   "Str",
+   "r"
+  ],
+  "activeProfile": [
+   "Str",
+   "r"
+  ],
+  "activeProfileRole": [
+   "Str",
+   "r"
+  ],
+  "addHousehold": [
+   "Str",
+   "w"
+  ],
+  "authenticateAdultProfile": [
+   "Has",
+   "rw"
+  ],
+  "finalizeChildProfile": [
+   "Str",
+   "w"
+  ],
+  "finalizeChildProfileRemoval": [
+   "Str",
+   "w"
+  ],
+  "getActiveProfileRoleAndId": [
+   "Str",
+   "r"
+  ],
+  "getActiveProfileRoleAndName": [
+   "Str",
+   "r"
+  ],
+  "getAllProfiles": [
+   "Str",
+   "r"
+  ],
+  "getChildProfileById": [
+   "Has",
+   "rw"
+  ],
+  "getCustomerDevicesInfo": [
+   "Has",
+   "rw"
+  ],
+  "getHouseholdId": [
+   "Str",
+   "r"
+  ],
+  "isBookSharingEnabled": [
+   "Has",
+   "rw"
+  ],
+  "isGlobalSharingEnabled": [
+   "Has",
+   "rw"
+  ],
+  "linkSecondaryAdultToHousehold": [
+   "Str",
+   "w"
+  ],
+  "paymentInfo": [
+   "Str",
+   "rw"
+  ],
+  "removeHousehold": [
+   "Str",
+   "w"
+  ],
+  "resetActiveProfile": [
+   "Str",
+   "w"
+  ],
+  "setBookSharing": [
+   "Str",
+   "w"
+  ],
+  "setCustomerDevicesInfo": [
+   "Str",
+   "w"
+  ],
+  "setGlobalSharing": [
+   "Str",
+   "w"
+  ],
+  "syncHousehold": [
+   "Int",
+   "w"
+  ],
+  "updateChildProfile": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.indexer": {
+  "debugTextDumpCount": [
+   "Int",
+   "rw"
+  ],
+  "dumpIndexerState": [
+   "Int",
+   "w"
+  ],
+  "indexAndSearchContent": [
+   "Str",
+   "w"
+  ],
+  "numberOfItemsToBeIndexed": [
+   "Int",
+   "r"
+  ],
+  "pauseIndexerMilliseconds": [
+   "Int",
+   "w"
+  ],
+  "pauseIndexerSourceMilliseconds": [
+   "Str",
+   "w"
+  ],
+  "pauseIndexerTillTimeMilliseconds": [
+   "Str",
+   "r"
+  ],
+  "updateIndexerState": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.instantSearch": {
+  "freetimeSuggestionsRequest": [
+   "Str",
+   "w"
+  ],
+  "handleSearchItem": [
+   "Str",
+   "w"
+  ],
+  "initializeSearch": [
+   "Int",
+   "w"
+  ],
+  "searchRequest": [
+   "Str",
+   "w"
+  ],
+  "storeSuggestionsRequest": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.junoACSHelper": {
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "refreshCache": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.kaf": {
+  "allocHeap": [
+   "Int",
+   "w"
+  ],
+  "callCVM": [
+   "Str",
+   "w"
+  ],
+  "callInspector": [
+   "Str",
+   "w"
+  ],
+  "currentDisplayMode": [
+   "Int",
+   "rw"
+  ],
+  "delayFrameworkStart": [
+   "Int",
+   "rw"
+  ],
+  "dumpHeap": [
+   "Str",
+   "w"
+  ],
+  "dumpHeapUsage": [
+   "Str",
+   "r"
+  ],
+  "dumpHeapWithoutGC": [
+   "Str",
+   "w"
+  ],
+  "dumpNativeHeapStats": [
+   "Str",
+   "w"
+  ],
+  "frameworkStarted": [
+   "Int",
+   "r"
+  ],
+  "heapUsed": [
+   "Int",
+   "r"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "ondemand": [
+   "Has",
+   "rw"
+  ],
+  "ondemand_string_prop": [
+   "Str",
+   "w"
+  ],
+  "purgeSoftRefs": [
+   "Str",
+   "w"
+  ],
+  "setManualTime": [
+   "Str",
+   "w"
+  ],
+  "sunriseTime": [
+   "Has",
+   "rw"
+  ],
+  "sunsetTime": [
+   "Has",
+   "rw"
+  ],
+  "timezoneId": [
+   "Str",
+   "r"
+  ]
+ },
+ "com.lab126.keyboard": {
+  "appID": [
+   "Str",
+   "r"
+  ],
+  "bounds": [
+   "Str",
+   "r"
+  ],
+  "close": [
+   "Str",
+   "w"
+  ],
+  "diacriticalId": [
+   "Int",
+   "r"
+  ],
+  "dumpWidget": [
+   "Int",
+   "rw"
+  ],
+  "flags": [
+   "Int",
+   "r"
+  ],
+  "height": [
+   "Int",
+   "r"
+  ],
+  "id": [
+   "Int",
+   "r"
+  ],
+  "keyboard_language": [
+   "Str",
+   "r"
+  ],
+  "lang": [
+   "Int",
+   "r"
+  ],
+  "language": [
+   "Str",
+   "rw"
+  ],
+  "languages": [
+   "Str",
+   "rw"
+  ],
+  "largeFont": [
+   "Str",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "open": [
+   "Str",
+   "w"
+  ],
+  "preedit": [
+   "Str",
+   "r"
+  ],
+  "rescan": [
+   "Str",
+   "r"
+  ],
+  "setSurround": [
+   "Str",
+   "w"
+  ],
+  "show": [
+   "Int",
+   "r"
+  ],
+  "uiQueryHash": [
+   "Has",
+   "rw"
+  ],
+  "web": [
+   "Int",
+   "r"
+  ]
+ },
+ "com.lab126.kids": {
+  "getRemainingBedtime": [
+   "Str",
+   "rw"
+  ],
+  "isBedTimeEnabled": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.lab126.kidsModule": {
+  "showKidsCAADMonitorDialog": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.kindleStatusService": {
+  "log": [
+   "Str",
+   "w"
+  ],
+  "logToFile": [
+   "Str",
+   "w"
+  ],
+  "recordConfigMetrics": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.kindlecurator": {
+  "KcImpression": [
+   "Str",
+   "w"
+  ],
+  "bcErrorMetric": [
+   "Str",
+   "w"
+  ],
+  "bookCoverImpression": [
+   "Str",
+   "w"
+  ],
+  "bookInfo": [
+   "Str",
+   "r"
+  ],
+  "buttonClicked": [
+   "Str",
+   "w"
+  ],
+  "enableBookCover": [
+   "Int",
+   "w"
+  ],
+  "isBCFeatureAvailable": [
+   "Int",
+   "r"
+  ],
+  "isBookCoverEnabled": [
+   "Int",
+   "r"
+  ]
+ },
+ "com.lab126.kpp.bookwidget": {},
+ "com.lab126.kpp.yjextractor": {
+  "add": [
+   "Str",
+   "w"
+  ],
+  "delete": [
+   "Str",
+   "w"
+  ],
+  "update": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.kppArchiveCover": {},
+ "com.lab126.kppHomeApp": {
+  "ftuSubscribed": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.kppOOBEModule": {},
+ "com.lab126.kppQuickSettings": {
+  "uiQueryHash": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.kppbrowser": {
+  "deleteAllHistory": [
+   "Str",
+   "w"
+  ],
+  "emitBrowserLoadTimeMetrics": [
+   "Str",
+   "w"
+  ],
+  "getAllSettings": [
+   "Str",
+   "r"
+  ],
+  "getLastOpenPage": [
+   "Str",
+   "r"
+  ],
+  "insertBookmark": [
+   "Str",
+   "w"
+  ],
+  "insertOrUpdateHistory": [
+   "Str",
+   "w"
+  ],
+  "invokeAction": [
+   "Str",
+   "w"
+  ],
+  "isBookmarkPresent": [
+   "Has",
+   "rw"
+  ],
+  "migrateDataFromMesquite": [
+   "Str",
+   "w"
+  ],
+  "updateSetting": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.kppchromebar": {
+  "configureChrome": [
+   "Str",
+   "w"
+  ],
+  "configurePillState": [
+   "Str",
+   "w"
+  ],
+  "initKPPChromeDataReady": [
+   "Str",
+   "rw"
+  ],
+  "searchResults": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.kppkaf": {
+  "getDTCPStatus": [
+   "Str",
+   "rw"
+  ],
+  "homeAdRequest": [
+   "Has",
+   "rw"
+  ],
+  "kppAccessToken": [
+   "Str",
+   "rw"
+  ],
+  "kppAddToGoodreadShelf": [
+   "Has",
+   "rw"
+  ],
+  "kppCookies": [
+   "Str",
+   "rw"
+  ],
+  "kppFollowAuthorAction": [
+   "Has",
+   "rw"
+  ],
+  "kppGetFollowAuthorStatus": [
+   "Has",
+   "rw"
+  ],
+  "kppUserAgent": [
+   "Str",
+   "rw"
+  ],
+  "kppUserSession": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.kppreader.bev": {},
+ "com.lab126.kppsettings": {
+  "timeFormat": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.lab126.kppstorage": {},
+ "com.lab126.ksdkConnectionutil": {},
+ "com.lab126.ksdkCoverArt": {},
+ "com.lab126.ksdkDevicePolicy": {},
+ "com.lab126.ksdkInBook": {
+  "kppOnQueryResponseReceived": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.ksdkMembership": {},
+ "com.lab126.ksdkRemoteLicenseRelease": {
+  "kppOnQueryResponseReceived": [
+   "Str",
+   "w"
+  ],
+  "kppOnReleaseQueryResponseReceived": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.kwis": {
+  "daemon": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.kwis.weblabTreatments": {
+  "experiments": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.legalComplianceService": {
+  "gdprValue": [
+   "Int",
+   "rw"
+  ],
+  "isGdprApplicable": [
+   "Int",
+   "r"
+  ]
+ },
+ "com.lab126.linux.arm.connectionutilities": {
+  "captivePortalResponse": [
+   "Str",
+   "w"
+  ],
+  "demoWifiNotAvailableAlertResponse": [
+   "Str",
+   "w"
+  ],
+  "wifiPopupDone": [
+   "Str",
+   "w"
+  ],
+  "wirelessOn": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.linux.arm.metrics": {},
+ "com.lab126.liveTutorial": {
+  "startTutorial": [
+   "Str",
+   "w"
+  ],
+  "uiQueryHash": [
+   "Has",
+   "rw"
+  ],
+  "visibleWindowsResponse": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.lxinit": {},
+ "com.lab126.maplite.client2193": {},
+ "com.lab126.minervad": {
+  "emitMinervaMetrics": [
+   "Has",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.lab126.mobile.overrideWeblabTreatments": {
+  "getallweblabs": [
+   "Has",
+   "rw"
+  ],
+  "getoverriddenweblabs": [
+   "Has",
+   "rw"
+  ],
+  "setoverriddenweblabs": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.mobile.weblabTreatments": {
+  "addweblabs": [
+   "Has",
+   "rw"
+  ],
+  "getexperiments": [
+   "Has",
+   "rw"
+  ],
+  "getrealtimetreatments": [
+   "Int",
+   "w"
+  ],
+  "recordtriggers": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.mtp": {
+  "enableDebugLog": [
+   "Int",
+   "w"
+  ],
+  "isMtpStarted": [
+   "Int",
+   "r"
+  ],
+  "shutdownMTP": [
+   "Str",
+   "w"
+  ],
+  "startMtp": [
+   "Int",
+   "w"
+  ],
+  "stopMtp": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.notebook.metadataSync": {
+  "nextContentPage": [
+   "Has",
+   "rw"
+  ],
+  "removeContent": [
+   "Has",
+   "rw"
+  ],
+  "syncNotebookDataSets": [
+   "Has",
+   "rw"
+  ],
+  "updateContent": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.odot": {
+  "queueMessage": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.phd": {
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "newSPHSchedule": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.pillow": {
+  "disableEnablePillow": [
+   "Str",
+   "w"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.lab126.playermgr": {
+  "AUDIBLE_CurrentPosition": [
+   "Int",
+   "r"
+  ],
+  "AUDIBLE_PlaySpeed": [
+   "Int",
+   "r"
+  ],
+  "AUDIBLE_State": [
+   "Int",
+   "r"
+  ],
+  "Close": [
+   "Str",
+   "w"
+  ],
+  "InPlayback": [
+   "Int",
+   "r"
+  ],
+  "Open": [
+   "Str",
+   "w"
+  ],
+  "Pause": [
+   "Str",
+   "w"
+  ],
+  "Play": [
+   "Str",
+   "w"
+  ],
+  "PlayParameter": [
+   "Str",
+   "w"
+  ],
+  "PlaySpeed": [
+   "Str",
+   "w"
+  ],
+  "Seek": [
+   "Str",
+   "w"
+  ],
+  "Stop": [
+   "Str",
+   "w"
+  ],
+  "TTS_PlaySpeed": [
+   "Int",
+   "r"
+  ],
+  "TTS_State": [
+   "Int",
+   "r"
+  ],
+  "gstLogLevel": [
+   "Int",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.lab126.pmond": {
+  "heartbeat_start": [
+   "Str",
+   "w"
+  ],
+  "heartbeat_stop": [
+   "Str",
+   "w"
+  ],
+  "kill": [
+   "Str",
+   "w"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "mem_limit": [
+   "Str",
+   "w"
+  ],
+  "mem_warn": [
+   "Str",
+   "w"
+  ],
+  "restart": [
+   "Str",
+   "w"
+  ],
+  "start": [
+   "Str",
+   "w"
+  ],
+  "start_monitoring": [
+   "Int",
+   "w"
+  ],
+  "stop": [
+   "Str",
+   "w"
+  ],
+  "stop_monitoring": [
+   "Int",
+   "w"
+  ],
+  "summary": [
+   "Str",
+   "r"
+  ],
+  "system_memory_status": [
+   "Str",
+   "r"
+  ]
+ },
+ "com.lab126.powerd": {
+  "abortSuspend": [
+   "Int",
+   "w"
+  ],
+  "addSuspendLevels": [
+   "Int",
+   "w"
+  ],
+  "amberOneRawIntensity": [
+   "Int",
+   "r"
+  ],
+  "amberSchedEnable": [
+   "Int",
+   "rw"
+  ],
+  "amberSchedEndTime": [
+   "Str",
+   "rw"
+  ],
+  "amberSchedInfo": [
+   "Has",
+   "rw"
+  ],
+  "amberSchedMode": [
+   "Str",
+   "rw"
+  ],
+  "amberSchedStartTime": [
+   "Str",
+   "rw"
+  ],
+  "amberTwoRawIntensity": [
+   "Int",
+   "r"
+  ],
+  "battLevel": [
+   "Int",
+   "r"
+  ],
+  "battStateInfo": [
+   "Str",
+   "r"
+  ],
+  "battTemperature": [
+   "Int",
+   "r"
+  ],
+  "currentAmberLevel": [
+   "Int",
+   "rw"
+  ],
+  "deferRestart": [
+   "Int",
+   "w"
+  ],
+  "deferSuspend": [
+   "Int",
+   "w"
+  ],
+  "deviceRestart": [
+   "Int",
+   "w"
+  ],
+  "disableScreenOff": [
+   "Int",
+   "rw"
+  ],
+  "flAuto": [
+   "Int",
+   "rw"
+  ],
+  "flIntensity": [
+   "Int",
+   "rw"
+  ],
+  "flMaxIntensity": [
+   "Int",
+   "r"
+  ],
+  "flRawIntensity": [
+   "Int",
+   "r"
+  ],
+  "flStartup": [
+   "Int",
+   "w"
+  ],
+  "flTurboBrightnessIntensity": [
+   "Int",
+   "r"
+  ],
+  "hasMoisture": [
+   "Int",
+   "r"
+  ],
+  "isCharging": [
+   "Int",
+   "r"
+  ],
+  "isLowTempState": [
+   "Int",
+   "r"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "powerButton": [
+   "Int",
+   "w"
+  ],
+  "preventScreenSaver": [
+   "Int",
+   "rw"
+  ],
+  "resetToNonSchedAmberLevel": [
+   "Int",
+   "w"
+  ],
+  "restartAlertResponse": [
+   "Str",
+   "w"
+  ],
+  "rtcWakeup": [
+   "Int",
+   "w"
+  ],
+  "rtcWakeup2": [
+   "Str",
+   "w"
+  ],
+  "schedAmberLevel": [
+   "Int",
+   "rw"
+  ],
+  "screenSaverTimeout": [
+   "Int",
+   "rw"
+  ],
+  "sendPendingResume": [
+   "Int",
+   "w"
+  ],
+  "shutdownAlertResponse": [
+   "Str",
+   "w"
+  ],
+  "state": [
+   "Str",
+   "r"
+  ],
+  "status": [
+   "Str",
+   "r"
+  ],
+  "suspendGrace": [
+   "Int",
+   "w"
+  ],
+  "touchScreenSaverTimeout": [
+   "Int",
+   "w"
+  ],
+  "usbState": [
+   "Int",
+   "r"
+  ],
+  "wakeUp": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.quickactions": {
+  "getSyncState": [
+   "Str",
+   "r"
+  ],
+  "syncAndCheck": [
+   "Str",
+   "w"
+  ],
+  "toggleAirplaneMode": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.reader.KPPBridge": {
+  "closeIndex": [
+   "Int",
+   "rw"
+  ],
+  "invokeAction": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.lab126.reader.languagelayer": {
+  "getDownloadStatus": [
+   "Str",
+   "r"
+  ],
+  "getHidden": [
+   "Str",
+   "r"
+  ],
+  "reset": [
+   "Str",
+   "w"
+  ],
+  "showDifficulty": [
+   "Str",
+   "w"
+  ],
+  "wordWiseDecorations": [
+   "Has",
+   "rw"
+  ],
+  "wordwiseSidecarAvailableCurrentBook": [
+   "Str",
+   "r"
+  ]
+ },
+ "com.lab126.reader.qa": {
+  "fontBoldness": [
+   "Int",
+   "rw"
+  ],
+  "fontSize": [
+   "Int",
+   "rw"
+  ],
+  "fontStyle": [
+   "Str",
+   "rw"
+  ],
+  "getFontStyles": [
+   "Str",
+   "r"
+  ],
+  "lineSpacing": [
+   "Int",
+   "rw"
+  ]
+ },
+ "com.lab126.reader.readingtimer": {
+  "getReadingProgressTypes": [
+   "Str",
+   "r"
+  ],
+  "readingProgressType": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.lab126.readingstreams": {
+  "hideContext": [
+   "Has",
+   "rw"
+  ],
+  "openContext": [
+   "Has",
+   "rw"
+  ],
+  "performAction": [
+   "Has",
+   "rw"
+  ],
+  "recordSetting": [
+   "Has",
+   "rw"
+  ],
+  "showContext": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.readnow": {
+  "kppAcquisitionActionHandler": [
+   "Has",
+   "rw"
+  ],
+  "kppActionProgressLogs": [
+   "Has",
+   "rw"
+  ],
+  "kppAudibleContext": [
+   "Has",
+   "rw"
+  ],
+  "kppAudibleSearchResultAction": [
+   "Str",
+   "w"
+  ],
+  "kppAudibleSearchSupportedAction": [
+   "Has",
+   "rw"
+  ],
+  "kppConnectWifi": [
+   "Has",
+   "rw"
+  ],
+  "kppCoverArtCancelPendingDownloads": [
+   "Has",
+   "rw"
+  ],
+  "kppCoverArtDownload": [
+   "Has",
+   "rw"
+  ],
+  "kppCreateCollection": [
+   "Has",
+   "rw"
+  ],
+  "kppCustomerMembership": [
+   "Has",
+   "rw"
+  ],
+  "kppDeleteItemAction": [
+   "Has",
+   "rw"
+  ],
+  "kppDictionaryReferenceAction": [
+   "Has",
+   "rw"
+  ],
+  "kppDownloadAction": [
+   "Has",
+   "rw"
+  ],
+  "kppDownloadCancelAction": [
+   "Has",
+   "rw"
+  ],
+  "kppFreeTime": [
+   "Has",
+   "rw"
+  ],
+  "kppGetDevices": [
+   "Str",
+   "w"
+  ],
+  "kppGetMarketplaceAction": [
+   "Has",
+   "rw"
+  ],
+  "kppGetSeriesGroupedStatus": [
+   "Has",
+   "rw"
+  ],
+  "kppGoodReads": [
+   "Has",
+   "rw"
+  ],
+  "kppGoodreadsCurrentShelfAction": [
+   "Has",
+   "rw"
+  ],
+  "kppGoodreadsSearchResultAction": [
+   "Str",
+   "w"
+  ],
+  "kppGoodreadsSearchSupportedAction": [
+   "Has",
+   "rw"
+  ],
+  "kppHideCollection": [
+   "Has",
+   "rw"
+  ],
+  "kppInBookServiceQuery": [
+   "Str",
+   "w"
+  ],
+  "kppInbookSearchAction": [
+   "Str",
+   "w"
+  ],
+  "kppInbookSearchResultAction": [
+   "Has",
+   "rw"
+  ],
+  "kppIssues": [
+   "Has",
+   "rw"
+  ],
+  "kppLocalSearchSuggestionAction": [
+   "Has",
+   "rw"
+  ],
+  "kppMarkAsReadAction": [
+   "Has",
+   "rw"
+  ],
+  "kppMembershipEligibilityHandler": [
+   "Has",
+   "rw"
+  ],
+  "kppMycdActions": [
+   "Has",
+   "rw"
+  ],
+  "kppPIIDetectionAction": [
+   "Has",
+   "rw"
+  ],
+  "kppReleaseLicenses": [
+   "Str",
+   "w"
+  ],
+  "kppRemoteLicenseRelease": [
+   "Has",
+   "rw"
+  ],
+  "kppRemoveCollection": [
+   "Has",
+   "rw"
+  ],
+  "kppRemoveItemsFromCollections": [
+   "Has",
+   "rw"
+  ],
+  "kppRenameCollection": [
+   "Has",
+   "rw"
+  ],
+  "kppReturnBorrowedBook": [
+   "Has",
+   "rw"
+  ],
+  "kppSearchItemResultAction": [
+   "Str",
+   "w"
+  ],
+  "kppSearchStringPrepAction": [
+   "Has",
+   "rw"
+  ],
+  "kppSetCollectionItems": [
+   "Has",
+   "rw"
+  ],
+  "kppSetItemCollections": [
+   "Has",
+   "rw"
+  ],
+  "kppSharingService": [
+   "Has",
+   "rw"
+  ],
+  "kppStoreSearchSuggestionAction": [
+   "Str",
+   "w"
+  ],
+  "kppStoreSearchSupportedAction": [
+   "Has",
+   "rw"
+  ],
+  "kppTryASampleAction": [
+   "Has",
+   "rw"
+  ],
+  "kppUpdateCollectionLastAccessTime": [
+   "Has",
+   "rw"
+  ],
+  "kppWishList": [
+   "Has",
+   "rw"
+  ],
+  "oneTapDownloadFlow": [
+   "Has",
+   "rw"
+  ],
+  "openBook": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.settingsWifimanager": {},
+ "com.lab126.sharing": {
+  "isSharingEnabled": [
+   "Int",
+   "r"
+  ],
+  "shareBookEvent": [
+   "Str",
+   "w"
+  ],
+  "shareBookText": [
+   "Str",
+   "w"
+  ],
+  "shareMessageAboutBook": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.sph": {},
+ "com.lab126.stackdumpd": {},
+ "com.lab126.storagemanagement": {
+  "convertBytesToSize": [
+   "Has",
+   "rw"
+  ],
+  "readDeletableContentsSize": [
+   "Has",
+   "rw"
+  ],
+  "readFileCategorySize": [
+   "Has",
+   "rw"
+  ],
+  "readFileDetails": [
+   "Has",
+   "rw"
+  ],
+  "readResultSetSize": [
+   "Has",
+   "rw"
+  ],
+  "triggerContentsDeletion": [
+   "Has",
+   "rw"
+  ],
+  "triggerFilesDeletion": [
+   "Has",
+   "rw"
+  ],
+  "triggerFullScan": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.system": {
+  "boardid": [
+   "Str",
+   "r"
+  ],
+  "btDeviceReconfirmed": [
+   "Str",
+   "w"
+  ],
+  "date": [
+   "Str",
+   "w"
+  ],
+  "deleteWaveform": [
+   "Str",
+   "w"
+  ],
+  "deviceLocaleSelected": [
+   "Str",
+   "w"
+  ],
+  "disableASR": [
+   "Str",
+   "w"
+  ],
+  "disableTimeAutoUpdate": [
+   "Str",
+   "w"
+  ],
+  "displayTemperature": [
+   "Str",
+   "r"
+  ],
+  "enableTimeAutoUpdate": [
+   "Str",
+   "w"
+  ],
+  "executeDebugCommand": [
+   "Str",
+   "w"
+  ],
+  "guid": [
+   "Str",
+   "r"
+  ],
+  "isTimeAutoUpdateEnabled": [
+   "Str",
+   "r"
+  ],
+  "monoTime": [
+   "Str",
+   "r"
+  ],
+  "monoTimeSaved": [
+   "Str",
+   "r"
+  ],
+  "openFeedbackApp": [
+   "Str",
+   "w"
+  ],
+  "orientation": [
+   "Str",
+   "r"
+  ],
+  "panelCode": [
+   "Str",
+   "r"
+  ],
+  "panelWaveformversion": [
+   "Str",
+   "r"
+  ],
+  "sendEvent": [
+   "Str",
+   "w"
+  ],
+  "startVoiceView": [
+   "Str",
+   "w"
+  ],
+  "stopVoiceView": [
+   "Str",
+   "w"
+  ],
+  "takeScreenShot": [
+   "Str",
+   "w"
+  ],
+  "updateWaveform": [
+   "Str",
+   "w"
+  ],
+  "userstoreCreatedTime": [
+   "Str",
+   "r"
+  ],
+  "usid": [
+   "Str",
+   "r"
+  ],
+  "varLocalCreatedTime": [
+   "Str",
+   "r"
+  ],
+  "version": [
+   "Str",
+   "r"
+  ],
+  "waveformversion": [
+   "Str",
+   "r"
+  ]
+ },
+ "com.lab126.todo.kaf": {
+  "handleToDoItem": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.tphv3": {
+  "debugTphv3SessionCount": [
+   "Int",
+   "r"
+  ],
+  "debugTphv3SessionTimeout": [
+   "Int",
+   "r"
+  ],
+  "debugTphv3SilentPeriod": [
+   "Int",
+   "r"
+  ],
+  "debugTphv3State": [
+   "Int",
+   "r"
+  ],
+  "debugTphv3StillHereCount": [
+   "Int",
+   "r"
+  ],
+  "debugTphv3Supported": [
+   "Int",
+   "r"
+  ],
+  "debugTphv3UdpTphCount": [
+   "Int",
+   "r"
+  ]
+ },
+ "com.lab126.transferService": {
+  "transferProgressNotification": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.tutorialService": {
+  "clearAllTutorialStatus": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.volumd": {},
+ "com.lab126.whisperstore": {
+  "add_or_update_annotation_edit": [
+   "Has",
+   "rw"
+  ],
+  "clean_sync_table_on_book_delete": [
+   "Has",
+   "rw"
+  ],
+  "delete_annotation_edit": [
+   "Has",
+   "rw"
+  ],
+  "get_all_annotation": [
+   "Has",
+   "rw"
+  ],
+  "ingest_all_annotation": [
+   "Has",
+   "rw"
+  ],
+  "ingest_lpr_sidecar": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.wifid": {
+  "711": [
+   "Str",
+   "r"
+  ],
+  "certificateData": [
+   "Has",
+   "rw"
+  ],
+  "cmCheckConnection": [
+   "Str",
+   "w"
+  ],
+  "cmConnMode": [
+   "Str",
+   "w"
+  ],
+  "cmConnect": [
+   "Str",
+   "w"
+  ],
+  "cmDisconnect": [
+   "Str",
+   "w"
+  ],
+  "cmIntfInUse": [
+   "Int",
+   "r"
+  ],
+  "cmIntfInfo": [
+   "Has",
+   "rw"
+  ],
+  "cmNWProperties": [
+   "Has",
+   "rw"
+  ],
+  "cmState": [
+   "Str",
+   "r"
+  ],
+  "connMetadata": [
+   "Has",
+   "rw"
+  ],
+  "createNetConfig": [
+   "Has",
+   "rw"
+  ],
+  "createProfile": [
+   "Has",
+   "rw"
+  ],
+  "currentEssid": [
+   "Has",
+   "rw"
+  ],
+  "deleteCertificate": [
+   "Str",
+   "w"
+  ],
+  "deleteProfile": [
+   "Int",
+   "w"
+  ],
+  "enable": [
+   "Int",
+   "rw"
+  ],
+  "feelingLuckyProfile": [
+   "Str",
+   "r"
+  ],
+  "hotSpotDBDownloadStatus": [
+   "Int",
+   "w"
+  ],
+  "installCertificate": [
+   "Has",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "macAddress": [
+   "Str",
+   "r"
+  ],
+  "macSecret": [
+   "Str",
+   "r"
+  ],
+  "manufacturerCode": [
+   "Str",
+   "r"
+  ],
+  "netConfig": [
+   "Has",
+   "rw"
+  ],
+  "netidValue": [
+   "Has",
+   "rw"
+  ],
+  "profileCount": [
+   "Int",
+   "r"
+  ],
+  "profileData": [
+   "Has",
+   "rw"
+  ],
+  "resetSavePasswordPreference": [
+   "Int",
+   "w"
+  ],
+  "scan": [
+   "Str",
+   "w"
+  ],
+  "scanList": [
+   "Has",
+   "rw"
+  ],
+  "scanListCount": [
+   "Int",
+   "r"
+  ],
+  "scanState": [
+   "Str",
+   "r"
+  ],
+  "setRegDomCC": [
+   "Str",
+   "w"
+  ],
+  "signalStrength": [
+   "Str",
+   "r"
+  ]
+ },
+ "com.lab126.winmgr": {},
+ "com.lab126.winmgr.ligl": {},
+ "com.lab126.wishlist": {
+  "refreshCache": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.wmt": {},
+ "com.lab126.yjr.annotations": {
+  "annotationLabel": [
+   "Str",
+   "r"
+  ],
+  "getAllAnnotations": [
+   "Str",
+   "r"
+  ],
+  "getAnnotations": [
+   "Str",
+   "rw"
+  ],
+  "getCurrentBookMetadata": [
+   "Str",
+   "r"
+  ],
+  "gotoBookPosition": [
+   "Str",
+   "rw"
+  ],
+  "setValidatedNotes": [
+   "Str",
+   "w"
+  ],
+  "totalAnnotations": [
+   "Str",
+   "r"
+  ]
+ },
+ "dtcp.adpk.download": {
+  "adm_message": [
+   "Str",
+   "w"
+  ],
+  "adm_registration": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ]
+ },
+ "dtcp.adpk.remove": {
+  "adm_message": [
+   "Str",
+   "w"
+  ],
+  "adm_registration": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ]
+ },
+ "dtcp.set.adrs": {
+  "adm_message": [
+   "Str",
+   "w"
+  ],
+  "adm_registration": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ]
+ },
+ "whispersync.notification": {
+  "adm_message": [
+   "Str",
+   "w"
+  ],
+  "adm_registration": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ]
+ }
+}

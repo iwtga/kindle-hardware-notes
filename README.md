@@ -39,6 +39,10 @@ Taps 120 ms apart:
 
 See [HARDWARE.md](HARDWARE.md) for the parts list.
 
+## System service properties
+
+[lipc/pw6-5.17.1.0.4.json](lipc/pw6-5.17.1.0.4.json) lists 181 LIPC services and 887 properties with their type and access mode, so you can compare it with another firmware or model. Values are left out on purpose: many are personal (account IDs, email addresses, tokens), so don't publish raw `lipc-probe -a -v` output. `tools/lipc_docs.py` adds missing entries to the [kindlemodding.org](https://kindlemodding.org) pages.
+
 ## Running
 
 Copy a script to `/tmp` on the Kindle, leave KOReader idle, then from `/mnt/us/koreader`: `LD_LIBRARY_PATH=libs ./luajit /tmp/wfbench.lua 7`. The screen flashes, then your page is put back.
