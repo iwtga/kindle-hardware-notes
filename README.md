@@ -37,6 +37,8 @@ Taps 120 ms apart:
 
 `/sys/class/backlight/fp9967-bl0` is the warm LED and `fp9967-bl1` the cool one.
 
+See [HARDWARE.md](HARDWARE.md) for the parts list.
+
 ## Running
 
 Copy a script to `/tmp` on the Kindle, leave KOReader idle, then from `/mnt/us/koreader`: `LD_LIBRARY_PATH=libs ./luajit /tmp/wfbench.lua 7`. The screen flashes, then your page is put back.
