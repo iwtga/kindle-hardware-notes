@@ -1,0 +1,106 @@
+area,case,round,ioctl_ms,submitted_ms,complete_ms,status
+page,GLR16_full(koreader page turn),1,0.2,18.7,204.4,ok
+page,GLR16_partial,1,0.1,18.3,204.4,ok
+page,GL16_partial,1,0.1,16.3,204.7,ok
+page,AUTO_partial(koreader ui),1,0.2,15.3,251.4,ok
+page,DU_partial(koreader fast),1,0.2,16.5,133.9,ok
+page,GC16_partial,1,0.2,16.2,251.5,ok
+page,GC16_full(koreader flash),1,0.2,16.3,251.5,ok
+page,GLR16_full(koreader page turn),2,0.1,17.8,204.4,ok
+page,GLR16_partial,2,0.2,19.0,204.6,ok
+page,GL16_partial,2,0.2,15.1,204.4,ok
+page,AUTO_partial(koreader ui),2,0.6,16.2,251.8,ok
+page,DU_partial(koreader fast),2,1.0,16.2,134.5,ok
+page,GC16_partial,2,0.2,16.1,251.5,ok
+page,GC16_full(koreader flash),2,0.3,16.1,252.3,ok
+page,GLR16_full(koreader page turn),3,0.1,17.6,204.9,ok
+page,GLR16_partial,3,0.3,18.5,204.6,ok
+page,GL16_partial,3,0.2,15.4,204.3,ok
+page,AUTO_partial(koreader ui),3,0.3,16.8,251.3,ok
+page,DU_partial(koreader fast),3,0.3,15.2,134.2,ok
+page,GC16_partial,3,0.4,15.4,251.3,ok
+page,GC16_full(koreader flash),3,0.3,16.3,251.7,ok
+page,GLR16_full(koreader page turn),4,0.2,18.5,204.6,ok
+page,GLR16_partial,4,0.2,18.7,204.4,ok
+page,GL16_partial,4,0.2,15.4,204.4,ok
+page,AUTO_partial(koreader ui),4,0.2,15.4,251.3,ok
+page,DU_partial(koreader fast),4,0.2,16.1,134.3,ok
+page,GC16_partial,4,0.1,15.7,251.4,ok
+page,GC16_full(koreader flash),4,0.3,15.9,251.3,ok
+page,GLR16_full(koreader page turn),5,0.3,19.5,204.4,ok
+page,GLR16_partial,5,0.3,19.7,204.5,ok
+page,GL16_partial,5,0.1,16.2,204.5,ok
+page,AUTO_partial(koreader ui),5,0.2,16.3,251.5,ok
+page,DU_partial(koreader fast),5,0.1,16.1,134.3,ok
+page,GC16_partial,5,0.2,16.7,251.4,ok
+page,GC16_full(koreader flash),5,0.2,16.1,251.3,ok
+page,GLR16_full(koreader page turn),6,0.2,17.7,204.4,ok
+page,GLR16_partial,6,0.2,19.4,204.6,ok
+page,GL16_partial,6,0.1,16.0,204.9,ok
+page,AUTO_partial(koreader ui),6,0.2,16.0,251.4,ok
+page,DU_partial(koreader fast),6,0.2,15.6,134.0,ok
+page,GC16_partial,6,0.2,15.8,251.4,ok
+page,GC16_full(koreader flash),6,0.3,16.2,251.5,ok
+page,GLR16_full(koreader page turn),7,0.2,18.2,204.2,ok
+page,GLR16_partial,7,0.9,18.3,204.3,ok
+page,GL16_partial,7,0.2,16.0,204.2,ok
+page,AUTO_partial(koreader ui),7,0.3,16.1,252.0,ok
+page,DU_partial(koreader fast),7,0.8,15.3,133.8,ok
+page,GC16_partial,7,0.7,16.4,251.7,ok
+page,GC16_full(koreader flash),7,0.3,16.2,251.4,ok
+key,GLR16_full(koreader page turn),1,0.6,7.1,204.4,ok
+key,GLR16_partial,1,0.4,7.7,204.3,ok
+key,GL16_partial,1,0.2,4.4,204.5,ok
+key,AUTO_partial(koreader ui),1,0.1,4.5,251.5,ok
+key,DU_partial(koreader fast),1,0.3,5.1,134.0,ok
+key,A2_partial(koreader key flash),1,0.1,5.1,98.6,ok
+key,GC16_partial,1,0.2,6.5,251.5,ok
+key,GC16_full(koreader flash),1,0.9,5.8,229.5,ok
+key,GLR16_full(koreader page turn),2,0.3,8.0,204.7,ok
+key,GLR16_partial,2,0.1,7.9,204.5,ok
+key,GL16_partial,2,0.2,10.9,204.6,ok
+key,AUTO_partial(koreader ui),2,0.1,5.3,251.4,ok
+key,DU_partial(koreader fast),2,0.3,6.4,134.1,ok
+key,A2_partial(koreader key flash),2,0.1,5.8,98.7,ok
+key,GC16_partial,2,0.2,5.0,251.5,ok
+key,GC16_full(koreader flash),2,0.2,4.2,253.3,ok
+key,GLR16_full(koreader page turn),3,0.3,7.7,204.4,ok
+key,GLR16_partial,3,0.2,6.6,204.5,ok
+key,GL16_partial,3,0.3,5.6,204.3,ok
+key,AUTO_partial(koreader ui),3,0.1,6.0,251.4,ok
+key,DU_partial(koreader fast),3,0.3,6.0,134.1,ok
+key,A2_partial(koreader key flash),3,0.3,10.9,98.9,ok
+key,GC16_partial,3,0.1,4.8,251.3,ok
+key,GC16_full(koreader flash),3,0.1,4.1,251.1,ok
+key,GLR16_full(koreader page turn),4,0.3,7.5,207.1,ok
+key,GLR16_partial,4,0.2,7.0,204.4,ok
+key,GL16_partial,4,0.6,6.3,204.5,ok
+key,AUTO_partial(koreader ui),4,0.1,4.8,251.8,ok
+key,DU_partial(koreader fast),4,0.2,5.7,134.0,ok
+key,A2_partial(koreader key flash),4,0.5,4.7,98.7,ok
+key,GC16_partial,4,0.1,4.5,251.3,ok
+key,GC16_full(koreader flash),4,0.2,4.4,251.4,ok
+key,GLR16_full(koreader page turn),5,0.1,12.7,204.4,ok
+key,GLR16_partial,5,0.4,7.7,204.7,ok
+key,GL16_partial,5,0.2,5.1,204.6,ok
+key,AUTO_partial(koreader ui),5,0.3,5.1,251.6,ok
+key,DU_partial(koreader fast),5,0.3,5.3,133.9,ok
+key,A2_partial(koreader key flash),5,0.2,4.5,98.7,ok
+key,GC16_partial,5,0.2,4.2,251.4,ok
+key,GC16_full(koreader flash),5,0.4,5.3,251.8,ok
+key,GLR16_full(koreader page turn),6,0.3,7.8,204.5,ok
+key,GLR16_partial,6,0.1,8.0,204.4,ok
+key,GL16_partial,6,0.2,4.4,204.8,ok
+key,AUTO_partial(koreader ui),6,0.3,10.6,251.6,ok
+key,DU_partial(koreader fast),6,0.2,5.1,134.0,ok
+key,A2_partial(koreader key flash),6,0.2,4.7,98.7,ok
+key,GC16_partial,6,0.3,4.4,251.5,ok
+key,GC16_full(koreader flash),6,0.2,5.3,251.3,ok
+key,GLR16_full(koreader page turn),7,0.2,7.5,204.4,ok
+key,GLR16_partial,7,0.2,7.9,204.4,ok
+key,GL16_partial,7,0.1,4.2,204.3,ok
+key,AUTO_partial(koreader ui),7,0.2,4.0,251.4,ok
+key,DU_partial(koreader fast),7,0.4,5.4,134.9,ok
+key,A2_partial(koreader key flash),7,0.1,5.2,98.3,ok
+key,GC16_partial,7,0.2,10.7,251.6,ok
+key,GC16_full(koreader flash),7,0.2,5.1,251.1,ok
