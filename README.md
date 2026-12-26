@@ -23,6 +23,16 @@ For this content (black strokes with grey edges) AUTO took as long as GC16, not 
 
 Replays KOReader's updates for five taps. It is a simulation: KOReader's own drawing time is not included. The CSV has all six variants, 3 rounds each.
 
+Taps 120 ms apart:
+
+| Sequence | Blocked per tap (median) | Furthest behind |
+|---|---|---|
+| Key flash off | 0.2 ms | 0.6 ms |
+| Key flash on, as KOReader does it | 230 ms | 244 ms |
+| Key flash on, GL16 text field, no wait | 1.6 ms | 0.6 ms |
+
+`patches/2-mtk-ui-gl16.lua` is a KOReader user patch to try the last row ([koreader#16362](https://github.com/koreader/koreader/issues/16362)). It has not been tested with real typing yet, and it affects all non-flashing UI refreshes, so watch for ghosting.
+
 ## Confirmed on this device
 
 `/sys/class/backlight/fp9967-bl0` is the warm LED and `fp9967-bl1` the cool one.
