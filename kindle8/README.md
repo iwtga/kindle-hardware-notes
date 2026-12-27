@@ -95,6 +95,21 @@ Only `diags_kernel` has been flashed: the slot's own contents plus a text marker
 
 KOReader takes exclusive control of the touchscreen, so other programs see no events while it runs. `/sys/devices/platform/zforce2.0/test` still reports the number of fingers.
 
+## Battery curve
+
+The stock kernel (3.10.53-lab126) contains this open-circuit voltage table for the battery, given here as a `simple-battery` device tree property. The driver reports a design capacity of 909 mAh.
+
+```
+ocv-capacity-table-0 = <4167456 100>, <4109781 95>, <4065242 90>, <4025618 85>,
+		       <3989877 80>, <3958031 75>, <3929302 70>, <3900935 65>,
+		       <3869637 60>, <3838475 55>, <3815196 50>, <3799778 45>,
+		       <3788385 40>, <3779627 35>, <3770675 30>, <3755368 25>,
+		       <3736049 20>, <3713545 15>, <3685118 10>, <3645278 5>,
+		       <3465599 0>;
+```
+
+The table doesn't say which temperature it is for, and it has not been checked against a measured discharge yet.
+
 ## Battery temperature
 
 `BD71815_REG_VM_BTMP` (0x5f) read 0xab, and 200 - 0xab = 29 °C matches what the stock driver reports. Mainline's `bd71828-power` driver returned whole degrees where tenths are expected, as of December 2026. A fix was sent to linux-pm on 2026-12-28.
