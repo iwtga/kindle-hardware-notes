@@ -62,9 +62,32 @@ reboot -f bootloader
 The Kindle appears as USB `1949:d0d0`. `fastboot getvar product` answers `i.mx6sl eanab`, and `fastboot reboot` returns to the normal system. This was tried on one Kindle with firmware 5.16.2.1.1.
 
 - Write only to 0xB7: the same file can change any register of the power chip.
-- Flashing has not been tested, and a wrong flash can stop the Kindle from booting. There is no `boot` command to start a kernel from RAM.
+- A wrong flash can stop the Kindle from booting, and it may then need the case opened. Make a backup first, and don't try this if the power button is unreliable: you may need it to force a restart.
+- There is no `boot` command to start a kernel from RAM.
 - Without the register write, `reboot -f bootloader` just restarts normally, because the kernel stores that mode where this bootloader doesn't look.
 - It needs a running system, so it can't rescue a Kindle that no longer boots.
+
+### What each name writes
+
+Read from the table inside the second U-Boot. `fastboot flash` writes the image as it is to the start address, and only checks that it isn't too large.
+
+| Name | Start | Size | What is there on this Kindle |
+|---|---|---|---|
+| `bootloader` | 0x0 (boot0) | 0x80000 | both U-Boot builds: don't touch |
+| `prod` | 0x0 (boot0) | 0x30000 | first U-Boot: don't touch |
+| `bist` | 0x30000 (boot0) | 0x40000 | second U-Boot, the one with fastboot: don't touch |
+| `idme_data` | 0x80000 (boot0) | 0x1400 | device identity such as the serial number: don't touch |
+| `mbr` | 0x0 | 0x400 | partition table |
+| `kernel` | 0x41000 | 0xe00000 | device tree, then the kernel (uImage) at +0x19000 |
+| `diags_kernel` | 0xe41000 | 0xe00000 | same layout, not used by a normal boot |
+| `dtb` | 0x1fc0000 | 0x40000 | not where the device tree in use is |
+| `system` | 0x2000000 | 0x1c200000 | `mmcblk0p1` |
+| `diags` | 0x1e200000 | 0x4000000 | `mmcblk0p2` |
+| `recovery` | 0x22200000 | 0x4000000 | **`mmcblk0p3`: settings and account data, not a recovery system** |
+| `cache` | 0x26200000 | 0x1c200000 | start of `mmcblk0p4`, USB storage |
+| `userdata` | 0x42400000 | the rest | inside `mmcblk0p4`, USB storage |
+
+Only `diags_kernel` has been flashed: the slot's own contents plus a text marker in its last sector. Read back afterwards, the slot matched the image, and the partition table, the `kernel` slot and the space after `diags_kernel` were unchanged. The Kindle still booted normally.
 
 ## Touch
 
