@@ -1,0 +1,68 @@
+# Kindle 8th generation (2016, "KT3") hardware notes
+
+Readings from one Kindle 8 (board `eanab`, platform `heisenberg`) on its stock software: firmware 5.16.2.1.1, kernel 3.10.53-lab126. Collected and written up with Claude Code. Other units may use different parts.
+
+For mainline Linux on this model, see [AndreiVladescu's port](https://github.com/AndreiVladescu/Kindle8-Linux-Kernel-7-porting-DIY-SBC).
+
+## Parts, as the running system reports them
+
+| Part | Reported as |
+|---|---|
+| SoC | Freescale i.MX6 SoloLite, one Cortex-A9, 396 or 996 MHz |
+| RAM | 512 MB |
+| Storage | eMMC, 3817472 KiB |
+| Display | 600x800, 8bpp, driver `mxc_epdc_fb`, panel ED060SCSC1, waveform `V220_C257_BD9501_ED060SCSC1_TC` |
+| E-ink power | `fp9928` at i2c 0-0048 |
+| Power management, battery | ROHM `bd71815` at 0-004b |
+| Touch | Neonode zForce, driver `zforce2`, at 1-0050, firmware 1.0.0.4 |
+| Cover sensor | `heisenberg_hall` |
+| Wi-Fi | Broadcom BCM43430, driver `dhd`; 2.4 GHz only |
+| Front light | none |
+| Serial console | `ttymxc0`, 115200 baud |
+
+eMMC layout, in 512-byte sectors:
+
+| Partition | Start | Sectors | Use |
+|---|---|---|---|
+| `mmcblk0p1` | 65536 | 921600 | system, ext3 |
+| `mmcblk0p2` | 987136 | 131072 | `/usr/share/nh`, ext3 |
+| `mmcblk0p3` | 1118208 | 131072 | `/var/local`, ext3 (settings and account data) |
+| `mmcblk0p4` | 1249280 | 6385664 | USB storage |
+
+There are also two 4 MiB boot partitions.
+
+## Refresh times
+
+Median of 3 rounds, from sending the update until the driver reports it complete. The battery was at about 29 °C.
+
+| Waveform | Full page | Small area (56x64) |
+|---|---|---|
+| REAGL full (KOReader page turn) | 480 ms | 452 ms |
+| GL16 partial | 456 ms | 451 ms |
+| GC16_FAST partial (KOReader UI) | 456 ms | 451 ms |
+| GC16 full (KOReader flash) | 456 ms | 451 ms |
+| AUTO partial | 456 ms | 451 ms |
+| DU partial | 220 ms | 215 ms |
+| A2 partial (KOReader key flash) | 125 ms | 120 ms |
+
+The "FAST" modes were no faster than the normal ones. Timings don't show ghosting or image quality. All rounds are in [results/](results/wfbench-kt3-5.16.2.1.1.csv).
+
+To repeat this, copy `tools/wfbench-mx6.lua` to `/tmp` on the Kindle and leave KOReader idle. Then, from `/mnt/us/koreader`: `LD_LIBRARY_PATH=libs ./luajit /tmp/wfbench-mx6.lua 3`. The screen flashes, then your page is put back.
+
+## Touch
+
+`/sys/devices/platform/zforce2.0/ledlevel` shows the LED level and two photodiode signals for each position. On this working screen, with no finger on it, the signals are about 0x43 to 0x54 everywhere. All zeros could point to a fault on the receiving side.
+
+KOReader takes exclusive control of the touchscreen, so other programs see no events while it runs. `/sys/devices/platform/zforce2.0/test` still reports the number of fingers.
+
+## Battery temperature
+
+`BD71815_REG_VM_BTMP` (0x5f) read 0xab, and 200 - 0xab = 29 °C matches what the stock driver reports. Mainline's `bd71828-power` driver returned whole degrees where tenths are expected, as of December 2026. A fix was sent to linux-pm on 2026-12-28.
+
+## Cover sensor
+
+The driver's controls are in `/sys/devices/platform/heisenberg_hall.0`: `hall_detect`, `hall_trig_wkup`, `hall_gpio_pullup` and `hall_debug`. There is no `hall_enable`, so KOReader's "Disable cover events" can't work on this firmware ([koreader#16648](https://github.com/koreader/koreader/pull/16648)). The sensor itself has not been tested with a magnet.
+
+## System service properties
+
+[lipc/kt3-5.16.2.1.1.json](lipc/kt3-5.16.2.1.1.json) lists 52 LIPC services and 492 properties with their type and access mode. It covers the services that were running when the system wrote its diagnostic dumps, so it may be incomplete. Values are left out on purpose, because many are personal.

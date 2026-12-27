@@ -1,0 +1,2074 @@
+{
+ "AssetOwnership.SMD.Poll": {
+  "handleToDoItem": [
+   "Str",
+   "w"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "refreshCache": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ],
+  "transferProgressNotification": [
+   "Has",
+   "rw"
+  ]
+ },
+ "amazon.device.messaging": {
+  "FrameworkStarted": [
+   "Str",
+   "w"
+  ],
+  "adm_register": [
+   "Str",
+   "w"
+  ],
+  "adm_unregister": [
+   "Str",
+   "w"
+  ],
+  "credentialsInstalled": [
+   "Int",
+   "w"
+  ],
+  "interfaceChange": [
+   "Str",
+   "w"
+  ],
+  "managementStateChanged": [
+   "Int",
+   "w"
+  ],
+  "resuming": [
+   "Int",
+   "w"
+  ],
+  "wanRing": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.amazon.java.messagingservice": {
+  "adm_message": [
+   "Str",
+   "w"
+  ],
+  "adm_registration": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.KIWIBridge": {
+  "uiQuery": [
+   "Str",
+   "w"
+  ],
+  "uiQueryHash": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.KindleIdentity": {
+  "GUID": [
+   "Str",
+   "r"
+  ],
+  "deviceType": [
+   "Str",
+   "r"
+  ]
+ },
+ "com.lab126.LocalizationServices": {
+  "getTreatment": [
+   "Has",
+   "rw"
+  ],
+  "kllDictionary": [
+   "Str",
+   "w"
+  ],
+  "newItemLanguage": [
+   "Str",
+   "w"
+  ],
+  "refreshCache": [
+   "Str",
+   "w"
+  ],
+  "registerKWIS": [
+   "Str",
+   "rw"
+  ],
+  "updateContentPack": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.PasswordService": {
+  "isEnabled": [
+   "Int",
+   "r"
+  ],
+  "setPasscode": [
+   "Has",
+   "rw"
+  ],
+  "validatePasscodeAction": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.appmgrd": {
+  "activeApp": [
+   "Str",
+   "r"
+  ],
+  "activeAppPid": [
+   "Int",
+   "r"
+  ],
+  "activeContext": [
+   "Str",
+   "rw"
+  ],
+  "activeView": [
+   "Str",
+   "r"
+  ],
+  "backButtonState": [
+   "Int",
+   "r"
+  ],
+  "backgroundAppLoaded": [
+   "Str",
+   "w"
+  ],
+  "backgroundAppUnLoaded": [
+   "Str",
+   "w"
+  ],
+  "backward": [
+   "Int",
+   "w"
+  ],
+  "clearAllContext": [
+   "Int",
+   "w"
+  ],
+  "close": [
+   "Int",
+   "w"
+  ],
+  "defer": [
+   "Str",
+   "w"
+  ],
+  "forward": [
+   "Int",
+   "w"
+  ],
+  "goresult": [
+   "Str",
+   "w"
+  ],
+  "kppBackButtonPress": [
+   "Int",
+   "w"
+  ],
+  "load": [
+   "Str",
+   "w"
+  ],
+  "loadresult": [
+   "Str",
+   "w"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "logallapps": [
+   "Str",
+   "w"
+  ],
+  "loghistory": [
+   "Str",
+   "w"
+  ],
+  "oobeAppCrashResponse": [
+   "Str",
+   "w"
+  ],
+  "pauseresult": [
+   "Str",
+   "w"
+  ],
+  "peekAppHistory": [
+   "Str",
+   "r"
+  ],
+  "peekAppHistoryURI": [
+   "Str",
+   "r"
+  ],
+  "peekHistoryView": [
+   "Str",
+   "r"
+  ],
+  "popAppHistory": [
+   "Str",
+   "r"
+  ],
+  "runresult": [
+   "Str",
+   "w"
+  ],
+  "saveContextToView": [
+   "Str",
+   "w"
+  ],
+  "savecontext": [
+   "Str",
+   "w"
+  ],
+  "seekBackToView": [
+   "Str",
+   "w"
+  ],
+  "start": [
+   "Str",
+   "w"
+  ],
+  "startView": [
+   "Str",
+   "w"
+  ],
+  "startdefault": [
+   "Int",
+   "w"
+  ],
+  "stop": [
+   "Str",
+   "w"
+  ],
+  "unloadresult": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.archive": {
+  "handleToDoItem": [
+   "Str",
+   "w"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "refreshCache": [
+   "Str",
+   "w"
+  ],
+  "s2dm_message": [
+   "Str",
+   "w"
+  ],
+  "transferProgressNotification": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.blanket": {
+  "load": [
+   "Str",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "uiQuery": [
+   "Str",
+   "w"
+  ],
+  "unload": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.lab126.booklet": {
+  "kill": [
+   "Str",
+   "w"
+  ],
+  "run": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.bootactions": {
+  "executeDebugConfig": [
+   "Str",
+   "w"
+  ],
+  "load": [
+   "Str",
+   "w"
+  ],
+  "stop": [
+   "Str",
+   "w"
+  ],
+  "uiQueryHash": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.btfd": {
+  "BTconnectedDevName": [
+   "Str",
+   "r"
+  ],
+  "BTenable": [
+   "Str",
+   "w"
+  ],
+  "BTflightMode": [
+   "Int",
+   "w"
+  ],
+  "BTmetadata": [
+   "Has",
+   "rw"
+  ],
+  "BTplaybackData": [
+   "Has",
+   "rw"
+  ],
+  "BTstate": [
+   "Int",
+   "r"
+  ],
+  "Bond": [
+   "Str",
+   "w"
+  ],
+  "Connect": [
+   "Str",
+   "w"
+  ],
+  "Disconnect": [
+   "Str",
+   "w"
+  ],
+  "DiscoverA2DP": [
+   "Int",
+   "w"
+  ],
+  "DumpStateInfo": [
+   "Int",
+   "w"
+  ],
+  "ListConnected": [
+   "Has",
+   "rw"
+  ],
+  "ListDiscovered": [
+   "Has",
+   "rw"
+  ],
+  "ListPaired": [
+   "Has",
+   "rw"
+  ],
+  "PairUserConfirmation": [
+   "Int",
+   "w"
+  ],
+  "Unbond": [
+   "Str",
+   "w"
+  ],
+  "btPopupDone": [
+   "Str",
+   "w"
+  ],
+  "currentBTOperatingMode": [
+   "Int",
+   "r"
+  ],
+  "ensureBTconnection": [
+   "Str",
+   "w"
+  ],
+  "hasNeverPaired": [
+   "Int",
+   "r"
+  ],
+  "isAudibleAvailable": [
+   "Int",
+   "r"
+  ],
+  "isBtchQueuedOrRunning": [
+   "Int",
+   "r"
+  ],
+  "isBtchRunning": [
+   "Int",
+   "r"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "triggerBTscan": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.certmand": {
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "recoverDb": [
+   "Str",
+   "w"
+  ],
+  "refreshCache": [
+   "Str",
+   "w"
+  ],
+  "transferProgressNotification": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.chromebar": {
+  "ackLastChromeConfig": [
+   "Int",
+   "w"
+  ],
+  "activityIndicator": [
+   "Str",
+   "w"
+  ],
+  "configureChrome": [
+   "Str",
+   "w"
+  ],
+  "configureClock": [
+   "Int",
+   "w"
+  ],
+  "configurePill": [
+   "Int",
+   "w"
+  ],
+  "lastChromeConfig": [
+   "Str",
+   "rw"
+  ],
+  "replayChromeConfig": [
+   "Int",
+   "w"
+  ],
+  "searchResults": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.cloudcomm": {
+  "prefetchDynamicUpsellData": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.cmd": {
+  "activeInterface": [
+   "Str",
+   "r"
+  ],
+  "availableInterfaces": [
+   "Has",
+   "rw"
+  ],
+  "disableInterfaces": [
+   "Has",
+   "rw"
+  ],
+  "ensureConnection": [
+   "Str",
+   "w"
+  ],
+  "interfaceProperties": [
+   "Has",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "smsRecvRequired": [
+   "Int",
+   "rw"
+  ],
+  "wirelessEnable": [
+   "Int",
+   "rw"
+  ]
+ },
+ "com.lab126.contentpackd": {
+  "fontUpdateCallback": [
+   "Str",
+   "w"
+  ],
+  "fontsMountedState": [
+   "Int",
+   "r"
+  ],
+  "installKeyboard": [
+   "Str",
+   "w"
+  ],
+  "installTts": [
+   "Str",
+   "w"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "rebootDevice": [
+   "Str",
+   "w"
+  ],
+  "scanFont": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.cvm": {
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.lab126.demd": {
+  "demAppMetricsEmissionStatus": [
+   "Int",
+   "rw"
+  ],
+  "demOsMetricsEmissionStatus": [
+   "Int",
+   "rw"
+  ],
+  "logDemAppMetric": [
+   "Has",
+   "rw"
+  ],
+  "logDemOsMetric": [
+   "Has",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.lab126.deviced": {
+  "enable_touch": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.dpmManager": {
+  "contactInfo": [
+   "Str",
+   "r"
+  ],
+  "devicePolicyId": [
+   "Str",
+   "r"
+  ],
+  "getControlStatus": [
+   "Int",
+   "r"
+  ],
+  "isActiveContentDisabled": [
+   "Int",
+   "r"
+  ],
+  "isAnnotationsBackupDisabled": [
+   "Int",
+   "r"
+  ],
+  "isArchivedItemsDisabled": [
+   "Int",
+   "rw"
+  ],
+  "isBrowserDisabled": [
+   "Int",
+   "rw"
+  ],
+  "isChangeDictionaryDisabled": [
+   "Int",
+   "r"
+  ],
+  "isChangeLanguageDisabled": [
+   "Int",
+   "r"
+  ],
+  "isDeregisterDisabled": [
+   "Int",
+   "r"
+  ],
+  "isDiscoveryDisabled": [
+   "Int",
+   "rw"
+  ],
+  "isEditDeviceNameDisabled": [
+   "Int",
+   "r"
+  ],
+  "isEditPasscodeDisabled": [
+   "Int",
+   "r"
+  ],
+  "isEditPersonalInfoDisabled": [
+   "Int",
+   "r"
+  ],
+  "isExperimentalMenuDisabled": [
+   "Int",
+   "r"
+  ],
+  "isFactoryResetDisabled": [
+   "Int",
+   "r"
+  ],
+  "isKindleStoreDisabled": [
+   "Int",
+   "rw"
+  ],
+  "isManageWifiSettingsDisabled": [
+   "Int",
+   "r"
+  ],
+  "isMinPasscodeLengthEnabled": [
+   "Int",
+   "r"
+  ],
+  "isMp3PlayerDisabled": [
+   "Int",
+   "r"
+  ],
+  "isParentalPasswordSet": [
+   "Int",
+   "r"
+  ],
+  "isPopularHighlightsDisabled": [
+   "Int",
+   "r"
+  ],
+  "isPublicNotesDisabled": [
+   "Int",
+   "r"
+  ],
+  "isSettingsMenuDisabled": [
+   "Int",
+   "r"
+  ],
+  "isSocialNetworksDisabled": [
+   "Int",
+   "r"
+  ],
+  "isToggleAnnotationsBackupDisabled": [
+   "Int",
+   "r"
+  ],
+  "isTogglePopularHighlightsDisabled": [
+   "Int",
+   "r"
+  ],
+  "isTogglePublicNotesDisabled": [
+   "Int",
+   "r"
+  ],
+  "isToggleWirelessDisabled": [
+   "Int",
+   "r"
+  ],
+  "isTurnOffPasscodeDisabled": [
+   "Int",
+   "r"
+  ],
+  "isTurnOnPasscodeDisabled": [
+   "Int",
+   "r"
+  ],
+  "isWikipediaLookupDisabled": [
+   "Int",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "maxPasscodeAttempts": [
+   "Int",
+   "r"
+  ],
+  "minPasscodeLength": [
+   "Int",
+   "r"
+  ],
+  "notifyDeviceControlsStateChange": [
+   "Str",
+   "w"
+  ],
+  "parentalControlsHint": [
+   "Str",
+   "rw"
+  ],
+  "secondaryProxyExcludedHosts": [
+   "Str",
+   "r"
+  ],
+  "secondaryProxyHost": [
+   "Str",
+   "r"
+  ],
+  "secondaryProxyPort": [
+   "Str",
+   "r"
+  ],
+  "setParentalControlsPassword": [
+   "Has",
+   "rw"
+  ],
+  "showAppLockedAlert": [
+   "Has",
+   "rw"
+  ],
+  "validateParentalControlsPassword": [
+   "Has",
+   "rw"
+  ],
+  "wipeAfterMaxPasscodeAttempts": [
+   "Int",
+   "r"
+  ]
+ },
+ "com.lab126.dsus": {
+  "reportVersion": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.dynconfig": {
+  "handleToDoItem": [
+   "Str",
+   "w"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "transferProgressNotification": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.fastMetricsTmd": {
+  "transferProgressNotification": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.gtkstatusbar": {
+  "uiQueryHash": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.kaf": {
+  "allocHeap": [
+   "Int",
+   "w"
+  ],
+  "callCVM": [
+   "Str",
+   "w"
+  ],
+  "callInspector": [
+   "Str",
+   "w"
+  ],
+  "delayFrameworkStart": [
+   "Int",
+   "rw"
+  ],
+  "dumpHeap": [
+   "Str",
+   "w"
+  ],
+  "dumpHeapUsage": [
+   "Str",
+   "r"
+  ],
+  "dumpHeapWithoutGC": [
+   "Str",
+   "w"
+  ],
+  "dumpNativeHeapStats": [
+   "Str",
+   "w"
+  ],
+  "frameworkStarted": [
+   "Int",
+   "r"
+  ],
+  "heapUsed": [
+   "Int",
+   "r"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "purgeSoftRefs": [
+   "Str",
+   "w"
+  ],
+  "timezoneId": [
+   "Str",
+   "r"
+  ]
+ },
+ "com.lab126.keyboard": {
+  "appID": [
+   "Str",
+   "r"
+  ],
+  "bounds": [
+   "Str",
+   "r"
+  ],
+  "close": [
+   "Str",
+   "w"
+  ],
+  "diacriticalId": [
+   "Int",
+   "r"
+  ],
+  "dumpWidget": [
+   "Int",
+   "rw"
+  ],
+  "flags": [
+   "Int",
+   "r"
+  ],
+  "height": [
+   "Int",
+   "r"
+  ],
+  "id": [
+   "Int",
+   "r"
+  ],
+  "keyboard_language": [
+   "Str",
+   "r"
+  ],
+  "lang": [
+   "Int",
+   "r"
+  ],
+  "language": [
+   "Str",
+   "rw"
+  ],
+  "languages": [
+   "Str",
+   "rw"
+  ],
+  "largeFont": [
+   "Str",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "open": [
+   "Str",
+   "w"
+  ],
+  "preedit": [
+   "Str",
+   "r"
+  ],
+  "rescan": [
+   "Str",
+   "r"
+  ],
+  "setSurround": [
+   "Str",
+   "w"
+  ],
+  "show": [
+   "Int",
+   "r"
+  ],
+  "uiQueryHash": [
+   "Has",
+   "rw"
+  ],
+  "web": [
+   "Int",
+   "r"
+  ]
+ },
+ "com.lab126.kwis": {
+  "daemon": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.kwis.weblabTreatments": {
+  "experiments": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.linux.arm.connectionutilities": {
+  "captivePortalResponse": [
+   "Str",
+   "w"
+  ],
+  "demoWifiNotAvailableAlertResponse": [
+   "Str",
+   "w"
+  ],
+  "wifiPopupDone": [
+   "Str",
+   "w"
+  ],
+  "wirelessOn": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.mobile.weblabTreatments": {
+  "addweblabs": [
+   "Has",
+   "rw"
+  ],
+  "getexperiments": [
+   "Has",
+   "rw"
+  ],
+  "recordtriggers": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.odot": {
+  "queueMessage": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.ota": {
+  "autoInstall": [
+   "Int",
+   "rw"
+  ],
+  "checkForOTA": [
+   "Str",
+   "w"
+  ],
+  "getUpdateVersion": [
+   "Str",
+   "r"
+  ],
+  "isBootAfterSilentOTA": [
+   "Int",
+   "r"
+  ],
+  "isBootAfterUpdate": [
+   "Int",
+   "r"
+  ],
+  "isFirstBootAfterUpdate": [
+   "Int",
+   "r"
+  ],
+  "isUpdateAvailable": [
+   "Int",
+   "r"
+  ],
+  "isUpdatePending": [
+   "Str",
+   "r"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "refreshCache": [
+   "Str",
+   "w"
+  ],
+  "scanUserstoreForUpdates": [
+   "Int",
+   "w"
+  ],
+  "shouldShowReleaseNotesOnHome": [
+   "Int",
+   "r"
+  ],
+  "startUpdate": [
+   "Int",
+   "w"
+  ],
+  "subscribeForProgressUpdate": [
+   "Str",
+   "w"
+  ],
+  "transferProgressNotification": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.otav1": {
+  "handleToDoItem": [
+   "Str",
+   "w"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "transferProgressNotification": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.phd": {
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "newSPHSchedule": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.pillow": {
+  "activityIndicator": [
+   "Str",
+   "w"
+  ],
+  "applicationWindow": [
+   "Str",
+   "w"
+  ],
+  "customDialog": [
+   "Str",
+   "w"
+  ],
+  "debugInfo": [
+   "Str",
+   "w"
+  ],
+  "disableEnablePillow": [
+   "Str",
+   "w"
+  ],
+  "dismissChrome": [
+   "Str",
+   "w"
+  ],
+  "displayChrome": [
+   "Str",
+   "w"
+  ],
+  "interrogatePillow": [
+   "Str",
+   "w"
+  ],
+  "interrogatePillowHash": [
+   "Has",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "pillowAlert": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.playermgr": {
+  "AUDIBLE_CurrentPosition": [
+   "Int",
+   "r"
+  ],
+  "AUDIBLE_PlaySpeed": [
+   "Int",
+   "r"
+  ],
+  "AUDIBLE_State": [
+   "Int",
+   "r"
+  ],
+  "Close": [
+   "Str",
+   "w"
+  ],
+  "InPlayback": [
+   "Int",
+   "r"
+  ],
+  "Open": [
+   "Str",
+   "w"
+  ],
+  "Pause": [
+   "Str",
+   "w"
+  ],
+  "Play": [
+   "Str",
+   "w"
+  ],
+  "PlayParameter": [
+   "Str",
+   "w"
+  ],
+  "PlaySpeed": [
+   "Str",
+   "w"
+  ],
+  "Seek": [
+   "Str",
+   "w"
+  ],
+  "Stop": [
+   "Str",
+   "w"
+  ],
+  "TTS_PlaySpeed": [
+   "Int",
+   "r"
+  ],
+  "TTS_State": [
+   "Int",
+   "r"
+  ],
+  "gstLogLevel": [
+   "Int",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ]
+ },
+ "com.lab126.powerd": {
+  "abortSuspend": [
+   "Int",
+   "w"
+  ],
+  "addSuspendLevels": [
+   "Int",
+   "w"
+  ],
+  "battLevel": [
+   "Int",
+   "r"
+  ],
+  "battStateInfo": [
+   "Str",
+   "r"
+  ],
+  "battTemperature": [
+   "Int",
+   "r"
+  ],
+  "deferRestart": [
+   "Int",
+   "w"
+  ],
+  "deferSuspend": [
+   "Int",
+   "w"
+  ],
+  "deviceRestart": [
+   "Int",
+   "w"
+  ],
+  "disableScreenOff": [
+   "Int",
+   "rw"
+  ],
+  "flAuto": [
+   "Int",
+   "rw"
+  ],
+  "flIntensity": [
+   "Int",
+   "rw"
+  ],
+  "flMaxIntensity": [
+   "Int",
+   "r"
+  ],
+  "flRawIntensity": [
+   "Int",
+   "r"
+  ],
+  "flStartup": [
+   "Int",
+   "w"
+  ],
+  "flTurboBrightnessIntensity": [
+   "Int",
+   "r"
+  ],
+  "isCharging": [
+   "Int",
+   "r"
+  ],
+  "isLowTempState": [
+   "Int",
+   "r"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "powerButton": [
+   "Int",
+   "w"
+  ],
+  "preventScreenSaver": [
+   "Int",
+   "rw"
+  ],
+  "restartAlertResponse": [
+   "Str",
+   "w"
+  ],
+  "rtcWakeup": [
+   "Int",
+   "w"
+  ],
+  "rtcWakeup2": [
+   "Str",
+   "w"
+  ],
+  "sendPendingResume": [
+   "Int",
+   "w"
+  ],
+  "shutdownAlertResponse": [
+   "Str",
+   "w"
+  ],
+  "state": [
+   "Str",
+   "r"
+  ],
+  "status": [
+   "Str",
+   "r"
+  ],
+  "suspendGrace": [
+   "Int",
+   "w"
+  ],
+  "touchScreenSaverTimeout": [
+   "Int",
+   "w"
+  ],
+  "wakeUp": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.progressbar": {
+  "uiQueryHash": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.refreshCache": {
+  "captivePortalResponse": [
+   "Str",
+   "w"
+  ],
+  "demoWifiNotAvailableAlertResponse": [
+   "Str",
+   "w"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "refreshCacheFailure": [
+   "Str",
+   "w"
+  ],
+  "refreshCachePrintClients": [
+   "Int",
+   "w"
+  ],
+  "refreshCacheReady": [
+   "Str",
+   "w"
+  ],
+  "refreshCacheRun": [
+   "Int",
+   "w"
+  ],
+  "refreshCacheSuccess": [
+   "Str",
+   "w"
+  ],
+  "updateRefreshTime": [
+   "Has",
+   "rw"
+  ],
+  "wifiPopupDone": [
+   "Str",
+   "w"
+  ],
+  "wirelessOn": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.system": {
+  "boardid": [
+   "Str",
+   "r"
+  ],
+  "btDeviceReconfirmed": [
+   "Str",
+   "w"
+  ],
+  "date": [
+   "Str",
+   "w"
+  ],
+  "deleteWaveform": [
+   "Str",
+   "w"
+  ],
+  "deviceLocaleSelected": [
+   "Str",
+   "w"
+  ],
+  "disableASR": [
+   "Str",
+   "w"
+  ],
+  "disableTimeAutoUpdate": [
+   "Str",
+   "w"
+  ],
+  "displayTemperature": [
+   "Str",
+   "r"
+  ],
+  "enableTimeAutoUpdate": [
+   "Str",
+   "w"
+  ],
+  "executeDebugCommand": [
+   "Str",
+   "w"
+  ],
+  "guid": [
+   "Str",
+   "r"
+  ],
+  "isTimeAutoUpdateEnabled": [
+   "Str",
+   "r"
+  ],
+  "monoTime": [
+   "Str",
+   "r"
+  ],
+  "monoTimeSaved": [
+   "Str",
+   "r"
+  ],
+  "openFeedbackApp": [
+   "Str",
+   "w"
+  ],
+  "orientation": [
+   "Str",
+   "r"
+  ],
+  "panelCode": [
+   "Str",
+   "r"
+  ],
+  "panelWaveformversion": [
+   "Str",
+   "r"
+  ],
+  "sendEvent": [
+   "Str",
+   "w"
+  ],
+  "startVoiceView": [
+   "Str",
+   "w"
+  ],
+  "stopVoiceView": [
+   "Str",
+   "w"
+  ],
+  "takeScreenShot": [
+   "Str",
+   "w"
+  ],
+  "updateWaveform": [
+   "Str",
+   "w"
+  ],
+  "usid": [
+   "Str",
+   "r"
+  ],
+  "version": [
+   "Str",
+   "r"
+  ],
+  "waveformversion": [
+   "Str",
+   "r"
+  ]
+ },
+ "com.lab126.todo": {
+  "captivePortalResponse": [
+   "Str",
+   "w"
+  ],
+  "demoWifiNotAvailableAlertResponse": [
+   "Str",
+   "w"
+  ],
+  "disableToDo": [
+   "Int",
+   "w"
+  ],
+  "disableToDoForProfileSwitch": [
+   "Int",
+   "w"
+  ],
+  "driveAvailInternally": [
+   "Int",
+   "r"
+  ],
+  "enableToDo": [
+   "Int",
+   "w"
+  ],
+  "isToDoAvailable": [
+   "Str",
+   "w"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "reportStatus": [
+   "Str",
+   "w"
+  ],
+  "scheduleToDo": [
+   "Int",
+   "w"
+  ],
+  "scheduleToDoItems": [
+   "Str",
+   "w"
+  ],
+  "wifiPopupDone": [
+   "Str",
+   "w"
+  ],
+  "wirelessOn": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.todo.kaf": {
+  "handleToDoItem": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.tphv3": {
+  "debugTphv3SessionCount": [
+   "Int",
+   "r"
+  ],
+  "debugTphv3SessionTimeout": [
+   "Int",
+   "r"
+  ],
+  "debugTphv3SilentPeriod": [
+   "Int",
+   "r"
+  ],
+  "debugTphv3State": [
+   "Int",
+   "r"
+  ],
+  "debugTphv3StillHereCount": [
+   "Int",
+   "r"
+  ],
+  "debugTphv3Supported": [
+   "Int",
+   "r"
+  ],
+  "debugTphv3UdpTphCount": [
+   "Int",
+   "r"
+  ]
+ },
+ "com.lab126.transfer": {
+  "captivePortalResponse": [
+   "Str",
+   "w"
+  ],
+  "demoWifiNotAvailableAlertResponse": [
+   "Str",
+   "w"
+  ],
+  "dequeue": [
+   "Has",
+   "rw"
+  ],
+  "dump_queues": [
+   "Has",
+   "rw"
+  ],
+  "get_info": [
+   "Has",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "modify": [
+   "Has",
+   "rw"
+  ],
+  "obliterate": [
+   "Has",
+   "rw"
+  ],
+  "request_download": [
+   "Has",
+   "rw"
+  ],
+  "request_upload": [
+   "Has",
+   "rw"
+  ],
+  "send_status": [
+   "Has",
+   "rw"
+  ],
+  "wifiPopupDone": [
+   "Str",
+   "w"
+  ],
+  "wirelessOn": [
+   "Str",
+   "w"
+  ]
+ },
+ "com.lab126.transferService": {
+  "transferProgressNotification": [
+   "Has",
+   "rw"
+  ]
+ },
+ "com.lab126.tts.download": {
+  "downloadPackage": [
+   "Has",
+   "rw"
+  ],
+  "emitMetric": [
+   "Has",
+   "rw"
+  ],
+  "terminateDownload": [
+   "Int",
+   "w"
+  ],
+  "testDownloadFlow": [
+   "Int",
+   "w"
+  ]
+ },
+ "com.lab126.volumd": {
+  "disableMounting": [
+   "Int",
+   "rw"
+  ],
+  "driveModeState": [
+   "Int",
+   "r"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "recreateUserstoreResponse": [
+   "Str",
+   "w"
+  ],
+  "useUsbForNetwork": [
+   "Int",
+   "rw"
+  ],
+  "userstoreDeferUnmountRequest": [
+   "Int",
+   "w"
+  ],
+  "userstoreFreeSpace": [
+   "Int",
+   "r"
+  ],
+  "userstoreIsAvailable": [
+   "Int",
+   "r"
+  ],
+  "userstoreReadyToUnMount": [
+   "Int",
+   "w"
+  ],
+  "userstoreTotalSpace": [
+   "Int",
+   "r"
+  ]
+ },
+ "com.lab126.wifid": {
+  "certificateData": [
+   "Has",
+   "rw"
+  ],
+  "cmCheckConnection": [
+   "Str",
+   "w"
+  ],
+  "cmConnMode": [
+   "Str",
+   "w"
+  ],
+  "cmConnect": [
+   "Str",
+   "w"
+  ],
+  "cmDisconnect": [
+   "Str",
+   "w"
+  ],
+  "cmIntfInUse": [
+   "Int",
+   "r"
+  ],
+  "cmIntfInfo": [
+   "Has",
+   "rw"
+  ],
+  "cmNWProperties": [
+   "Has",
+   "rw"
+  ],
+  "cmState": [
+   "Str",
+   "r"
+  ],
+  "connMetadata": [
+   "Has",
+   "rw"
+  ],
+  "createNetConfig": [
+   "Has",
+   "rw"
+  ],
+  "createProfile": [
+   "Has",
+   "rw"
+  ],
+  "currentEssid": [
+   "Has",
+   "rw"
+  ],
+  "deleteCertificate": [
+   "Str",
+   "w"
+  ],
+  "deleteProfile": [
+   "Str",
+   "w"
+  ],
+  "enable": [
+   "Int",
+   "rw"
+  ],
+  "feelingLuckyProfile": [
+   "Str",
+   "r"
+  ],
+  "hotSpotDBDownloadStatus": [
+   "Int",
+   "w"
+  ],
+  "installCertificate": [
+   "Has",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "macAddress": [
+   "Str",
+   "r"
+  ],
+  "macSecret": [
+   "Str",
+   "r"
+  ],
+  "manufacturerCode": [
+   "Str",
+   "r"
+  ],
+  "netConfig": [
+   "Has",
+   "rw"
+  ],
+  "profileCount": [
+   "Int",
+   "r"
+  ],
+  "profileData": [
+   "Has",
+   "rw"
+  ],
+  "resetSavePasswordPreference": [
+   "Int",
+   "w"
+  ],
+  "scan": [
+   "Str",
+   "w"
+  ],
+  "scanList": [
+   "Has",
+   "rw"
+  ],
+  "scanListCount": [
+   "Int",
+   "r"
+  ],
+  "scanState": [
+   "Str",
+   "r"
+  ],
+  "setRegDomCC": [
+   "Str",
+   "w"
+  ],
+  "signalStrength": [
+   "Str",
+   "r"
+  ]
+ },
+ "com.lab126.winmgr": {
+  "ASRMode": [
+   "Int",
+   "rw"
+  ],
+  "accelerometer": [
+   "Str",
+   "r"
+  ],
+  "activeDialogCount": [
+   "Int",
+   "r"
+  ],
+  "chromeState": [
+   "Int",
+   "rw"
+  ],
+  "clearTrigger": [
+   "Str",
+   "w"
+  ],
+  "createTrigger": [
+   "Str",
+   "w"
+  ],
+  "debugInfo": [
+   "Str",
+   "rw"
+  ],
+  "defineWipeCurve": [
+   "Str",
+   "w"
+  ],
+  "eatTapMode": [
+   "Int",
+   "w"
+  ],
+  "enableDispalyEvents": [
+   "Int",
+   "rw"
+  ],
+  "epdcMode": [
+   "Str",
+   "rw"
+  ],
+  "extendAfterDamageTimeout": [
+   "Int",
+   "w"
+  ],
+  "extendDamageTimeout": [
+   "Int",
+   "w"
+  ],
+  "fakeKeyEvent": [
+   "Str",
+   "w"
+  ],
+  "fakeTap": [
+   "Str",
+   "w"
+  ],
+  "focusChrome": [
+   "Str",
+   "w"
+  ],
+  "getActiveAppTitle": [
+   "Str",
+   "r"
+  ],
+  "getAllWindows": [
+   "Str",
+   "w"
+  ],
+  "grip_enabled": [
+   "Int",
+   "rw"
+  ],
+  "isScreenSaverLayerWindowActive": [
+   "Int",
+   "r"
+  ],
+  "lightboxMode": [
+   "Int",
+   "rw"
+  ],
+  "liglDebugParams": [
+   "Str",
+   "w"
+  ],
+  "liglFlash": [
+   "Str",
+   "w"
+  ],
+  "liglPause": [
+   "Int",
+   "rw"
+  ],
+  "logLevel": [
+   "Str",
+   "rw"
+  ],
+  "logMask": [
+   "Str",
+   "rw"
+  ],
+  "orientation": [
+   "Str",
+   "r"
+  ],
+  "orientationLock": [
+   "Str",
+   "rw"
+  ],
+  "pageTurnkeyConfig": [
+   "Str",
+   "rw"
+  ],
+  "passwordDialogEnabled": [
+   "Int",
+   "rw"
+  ],
+  "refreshOnTurn": [
+   "Str",
+   "rw"
+  ],
+  "setAccOrientation": [
+   "Str",
+   "rw"
+  ],
+  "setPreference": [
+   "Str",
+   "w"
+  ],
+  "timerRemainingTime": [
+   "Int",
+   "rw"
+  ],
+  "visibleWindows": [
+   "Str",
+   "w"
+  ],
+  "winmgrReady": [
+   "Int",
+   "r"
+  ]
+ },
+ "com.lab126.winmgr.ligl": {
+  "dispMask": [
+   "Str",
+   "w"
+  ],
+  "logMask": [
+   "Str",
+   "w"
+  ]
+ }
+}

@@ -4,6 +4,8 @@ E-ink timings for the Kindle Paperwhite 12th gen (codename `sangria`, MediaTek `
 
 Conditions: firmware 5.17.1.0.4, kernel 5.15.41, panel at 29 °C, KOReader v2026.07.2 open but idle. The driver's "fast mode" was left as KOReader sets it.
 
+Notes for the 2016 Kindle 8th gen (KT3) are in [kindle8/](kindle8/README.md).
+
 ## Refresh modes (`tools/wfbench.lua`, 7 rounds, median)
 
 Time from sending the update until the driver reports it complete:
