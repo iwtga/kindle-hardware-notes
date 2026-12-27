@@ -49,6 +49,23 @@ The "FAST" modes were no faster than the normal ones. Timings don't show ghostin
 
 To repeat this, copy `tools/wfbench-mx6.lua` to `/tmp` on the Kindle and leave KOReader idle. Then, from `/mnt/us/koreader`: `LD_LIBRARY_PATH=libs ./luajit /tmp/wfbench-mx6.lua 3`. The screen flashes, then your page is put back.
 
+## Fastboot
+
+The boot partition holds two U-Boot 2014.04 builds. The second one has `fastboot`, and you can reach it without opening the case. The reboot mode is in the low 4 bits of BD71815 register 0xB7, 5 means fastboot, and it is cleared after one use. As root on the stock system:
+
+```
+echo "b7 5" > /sys/class/power_supply/bd7181x_bat/registers
+sync
+reboot -f bootloader
+```
+
+The Kindle appears as USB `1949:d0d0`. `fastboot getvar product` answers `i.mx6sl eanab`, and `fastboot reboot` returns to the normal system. This was tried on one Kindle with firmware 5.16.2.1.1.
+
+- Write only to 0xB7: the same file can change any register of the power chip.
+- Flashing has not been tested, and a wrong flash can stop the Kindle from booting. There is no `boot` command to start a kernel from RAM.
+- Without the register write, `reboot -f bootloader` just restarts normally, because the kernel stores that mode where this bootloader doesn't look.
+- It needs a running system, so it can't rescue a Kindle that no longer boots.
+
 ## Touch
 
 `/sys/devices/platform/zforce2.0/ledlevel` shows the LED level and two photodiode signals for each position. On this working screen, with no finger on it, the signals are about 0x43 to 0x54 everywhere. All zeros could point to a fault on the receiving side.
